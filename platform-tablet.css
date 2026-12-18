@@ -1,0 +1,56 @@
+@media (min-width: 601px) and (max-width: 900px) {
+  .layout {
+    grid-template-columns: 90px minmax(0, 1fr);
+  }
+
+  .sidebar {
+    width: 90px;
+  }
+
+  .brand {
+    justify-content: center;
+    padding-inline: 0;
+  }
+
+  .side-nav {
+    gap: 6px;
+    padding-inline: 8px;
+  }
+
+  .nav-item {
+    flex-direction: column;
+    gap: 3px;
+    min-height: 52px;
+    padding: 7px 2px;
+  }
+
+  .nav-item > span {
+    display: block !important;
+    font-size: 11px;
+    line-height: 1.4;
+    white-space: nowrap;
+  }
+
+  .workspace-body {
+    padding-inline: clamp(12px, 3vw, 24px);
+  }
+}
+
+@media (pointer: coarse) {
+  .topbar button,
+  .tabbar button,
+  .nav-item,
+  .profile-btn,
+  .pk-tabs button {
+    min-height: 44px;
+  }
+
+  .topbar .icon-btn,
+  .topbar .search-trigger {
+    min-width: 44px;
+  }
+
+  :is(.field, .toolbar, .chat-compose) :is(input, select, textarea) {
+    font-size: 16px;
+  }
+}

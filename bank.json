@@ -1,0 +1,4203 @@
+{
+  "expected": 478,
+  "questions": [
+    {
+      "id": "Q001",
+      "number": 1,
+      "type": "单选题",
+      "stem": "从党的十三大到十四大，以( )为标志，邓小平理论逐步走向成熟，形成科学体系。",
+      "options": [
+        {
+          "key": "A",
+          "text": "邓小平南方谈话"
+        },
+        {
+          "key": "B",
+          "text": "党的十四大"
+        },
+        {
+          "key": "C",
+          "text": "党的十三届四中全会"
+        },
+        {
+          "key": "D",
+          "text": "《邓小平文选》第三卷的发表"
+        }
+      ],
+      "answer": [
+        "A"
+      ],
+      "analysis": "",
+      "sourceDifficulty": "0.8-1.0 (易)",
+      "topic": "deng",
+      "keyPoint": true,
+      "hard": false,
+      "note": "1992年南方谈话是邓小平理论走向成熟的重要标志；与同年十四大的改革目标区分。",
+      "sourceWarning": ""
+    },
+    {
+      "id": "Q002",
+      "number": 2,
+      "type": "单选题",
+      "stem": "中国正式加入世界贸易组织的时间是( )",
+      "options": [
+        {
+          "key": "A",
+          "text": "1992年1月18日"
+        },
+        {
+          "key": "B",
+          "text": "2001年12月11日"
+        },
+        {
+          "key": "C",
+          "text": "1978年12月18日"
+        },
+        {
+          "key": "D",
+          "text": "2013年11月12日"
+        }
+      ],
+      "answer": [
+        "B"
+      ],
+      "analysis": "中国于2001年12月11日正式加入世界贸易组织。",
+      "sourceDifficulty": "0.8-1.0 (易)",
+      "topic": "world",
+      "keyPoint": true,
+      "hard": false,
+      "note": "加入WTO：2001年12月11日。与1992年南方谈话、1978年十一届三中全会分开记。",
+      "sourceWarning": ""
+    },
+    {
+      "id": "Q003",
+      "number": 3,
+      "type": "单选题",
+      "stem": "当前中国人均国民生产总值和人均收入仍居世界后列，仍然是世界上( )的发展中国家。",
+      "options": [
+        {
+          "key": "A",
+          "text": "最大"
+        },
+        {
+          "key": "B",
+          "text": "最小"
+        },
+        {
+          "key": "C",
+          "text": "经济滞后"
+        },
+        {
+          "key": "D",
+          "text": "经济发达"
+        }
+      ],
+      "answer": [
+        "A"
+      ],
+      "analysis": "",
+      "sourceDifficulty": "0.8-1.0 (易)",
+      "topic": "society",
+      "keyPoint": false,
+      "hard": true,
+      "note": "把核心概念和对应表述一起记忆，再比较相近选项。",
+      "sourceWarning": "题干使用“当前”，应结合原课程语境理解；保留来源标准答案。"
+    },
+    {
+      "id": "Q004",
+      "number": 4,
+      "type": "单选题",
+      "stem": "共建“一带一路”倡议提出的时间是( )",
+      "options": [
+        {
+          "key": "A",
+          "text": "1978年"
+        },
+        {
+          "key": "B",
+          "text": "1992年"
+        },
+        {
+          "key": "C",
+          "text": "2013年"
+        },
+        {
+          "key": "D",
+          "text": "2001年"
+        }
+      ],
+      "answer": [
+        "C"
+      ],
+      "analysis": "2013年提出共建丝绸之路经济带和21世纪海上丝绸之路倡议。",
+      "sourceDifficulty": "0.8-1.0 (易)",
+      "topic": "world",
+      "keyPoint": true,
+      "hard": false,
+      "note": "2013年提出共建“一带一路”倡议，同年还有上海自贸区与十八届三中全会。",
+      "sourceWarning": ""
+    },
+    {
+      "id": "Q005",
+      "number": 5,
+      "type": "单选题",
+      "stem": "构建社会主义和谐社会重在解决( )",
+      "options": [
+        {
+          "key": "A",
+          "text": "社会建设和民生领域突出问题"
+        },
+        {
+          "key": "B",
+          "text": "取消社会管理"
+        },
+        {
+          "key": "C",
+          "text": "放弃公平正义"
+        },
+        {
+          "key": "D",
+          "text": "停止公共服务"
+        }
+      ],
+      "answer": [
+        "A"
+      ],
+      "analysis": "和谐社会建设强调民主法治、公平正义、诚信友爱、安定有序等要求。",
+      "sourceDifficulty": "0.8-1.0 (易)",
+      "topic": "society",
+      "keyPoint": false,
+      "hard": false,
+      "note": "把核心概念和对应表述一起记忆，再比较相近选项。",
+      "sourceWarning": ""
+    },
+    {
+      "id": "Q006",
+      "number": 6,
+      "type": "单选题",
+      "stem": "邓小平南方谈话着力回答的关键问题是( )",
+      "options": [
+        {
+          "key": "A",
+          "text": "恢复高考录取制度"
+        },
+        {
+          "key": "B",
+          "text": "废止民族区域自治"
+        },
+        {
+          "key": "C",
+          "text": "取消对外开放口岸"
+        },
+        {
+          "key": "D",
+          "text": "姓“资”姓“社”等思想疑虑"
+        }
+      ],
+      "answer": [
+        "D"
+      ],
+      "analysis": "南方谈话推进解放思想，把改革开放推向新阶段。",
+      "sourceDifficulty": "0.8-1.0 (易)",
+      "topic": "deng",
+      "keyPoint": true,
+      "hard": false,
+      "note": "本题问现实思想疑虑，答案是“姓资姓社”；与“什么是社会主义、怎样建设社会主义”这一基本理论问题区分。",
+      "sourceWarning": ""
+    },
+    {
+      "id": "Q007",
+      "number": 7,
+      "type": "单选题",
+      "stem": "2013年11月12日，习近平在中共十八届三中全会第二次全体会议上的讲话中指出，全面深化改革必须以( )为出发点和落脚点。",
+      "options": [
+        {
+          "key": "A",
+          "text": "促进社会公平正义、增进人民福祉"
+        },
+        {
+          "key": "B",
+          "text": "提高社会生产力、增强综合国力"
+        },
+        {
+          "key": "C",
+          "text": "促进和平与发展"
+        },
+        {
+          "key": "D",
+          "text": "人类命运共同体"
+        }
+      ],
+      "answer": [
+        "A"
+      ],
+      "analysis": "",
+      "sourceDifficulty": "0.8-1.0 (易)",
+      "topic": "newera",
+      "keyPoint": false,
+      "hard": true,
+      "note": "把时间、会议名称与改革举措配对记忆，注意题目限定的历史阶段。",
+      "sourceWarning": ""
+    },
+    {
+      "id": "Q008",
+      "number": 8,
+      "type": "单选题",
+      "stem": "“四个全面”战略布局中居于战略目标地位的是( )",
+      "options": [
+        {
+          "key": "A",
+          "text": "全面从严治党"
+        },
+        {
+          "key": "B",
+          "text": "全面建设社会主义现代化国家"
+        },
+        {
+          "key": "C",
+          "text": "全面依法治国"
+        },
+        {
+          "key": "D",
+          "text": "全面深化改革"
+        }
+      ],
+      "answer": [
+        "B"
+      ],
+      "analysis": "新时代“四个全面”战略布局以全面建设社会主义现代化国家为战略目标。",
+      "sourceDifficulty": "0.8-1.0 (易)",
+      "topic": "newera",
+      "keyPoint": false,
+      "hard": true,
+      "note": "把核心概念和对应表述一起记忆，再比较相近选项。",
+      "sourceWarning": "“四个全面”的战略目标随历史阶段调整；本题标准答案采用“全面建设社会主义现代化国家”，勿与“全面建成小康社会”混记。"
+    },
+    {
+      "id": "Q009",
+      "number": 9,
+      "type": "单选题",
+      "stem": "在改革开放中，我们必须坚持的社会主义的根本原则是( )",
+      "options": [
+        {
+          "key": "A",
+          "text": "社会主义市场经济"
+        },
+        {
+          "key": "B",
+          "text": "以社会主义公有制经济为主体和共同富裕"
+        },
+        {
+          "key": "C",
+          "text": "实现人的全面发展"
+        },
+        {
+          "key": "D",
+          "text": "处理好计划与市场的关系"
+        }
+      ],
+      "answer": [
+        "B"
+      ],
+      "analysis": "",
+      "sourceDifficulty": "0.8-1.0 (易)",
+      "topic": "deng",
+      "keyPoint": false,
+      "hard": true,
+      "note": "把核心概念和对应表述一起记忆，再比较相近选项。",
+      "sourceWarning": ""
+    },
+    {
+      "id": "Q010",
+      "number": 10,
+      "type": "单选题",
+      "stem": "社会主义核心价值体系建设突出强调的是( )",
+      "options": [
+        {
+          "key": "A",
+          "text": "取消意识形态工作"
+        },
+        {
+          "key": "B",
+          "text": "用单一经济指标替代价值建设"
+        },
+        {
+          "key": "C",
+          "text": "削弱文化软实力"
+        },
+        {
+          "key": "D",
+          "text": "巩固全党全国人民团结奋斗的共同思想基础"
+        }
+      ],
+      "answer": [
+        "D"
+      ],
+      "analysis": "核心价值体系建设为改革发展提供精神支撑。",
+      "sourceDifficulty": "0.8-1.0 (易)",
+      "topic": "society",
+      "keyPoint": true,
+      "hard": false,
+      "note": "把核心概念和对应表述一起记忆，再比较相近选项。",
+      "sourceWarning": ""
+    },
+    {
+      "id": "Q011",
+      "number": 11,
+      "type": "单选题",
+      "stem": "习近平新时代中国特色社会主义思想明确以人民为中心的发展思想,不断促进人的全面发展和全体人民( )。",
+      "options": [
+        {
+          "key": "A",
+          "text": "实现温饱"
+        },
+        {
+          "key": "B",
+          "text": "共同富裕"
+        },
+        {
+          "key": "C",
+          "text": "同步富裕"
+        },
+        {
+          "key": "D",
+          "text": "按需分配"
+        }
+      ],
+      "answer": [
+        "B"
+      ],
+      "analysis": "",
+      "sourceDifficulty": "0.8-1.0 (易)",
+      "topic": "newera",
+      "keyPoint": false,
+      "hard": false,
+      "note": "把核心概念和对应表述一起记忆，再比较相近选项。",
+      "sourceWarning": ""
+    },
+    {
+      "id": "Q012",
+      "number": 12,
+      "type": "单选题",
+      "stem": "江泽民同志强调，发展是执政兴国的第一要务。对这一论断理解不正确的是( )",
+      "options": [
+        {
+          "key": "A",
+          "text": "社会主义要强大，要体现出优越性，关键在发展"
+        },
+        {
+          "key": "B",
+          "text": "解决中国所有问题都依赖于发展，只要发展了，一切问题自然就解决了。"
+        },
+        {
+          "key": "C",
+          "text": "中国这样一个发展中大国，能不能解决好发展问题，直接关系人心向背、事业兴衰"
+        },
+        {
+          "key": "D",
+          "text": "离开发展，坚持党的先进性、发挥社会主义优越性和实现民富国强都无从谈起"
+        }
+      ],
+      "answer": [
+        "B"
+      ],
+      "analysis": "",
+      "sourceDifficulty": "0.8-1.0 (易)",
+      "topic": "theory",
+      "keyPoint": false,
+      "hard": true,
+      "note": "先圈出否定词，再按来源标准答案判断，避免把错误选项背成事实。",
+      "sourceWarning": ""
+    },
+    {
+      "id": "Q013",
+      "number": 13,
+      "type": "单选题",
+      "stem": "“五位一体”总体布局是一个相互联系的有机体,其中( )是支撑。",
+      "options": [
+        {
+          "key": "A",
+          "text": "政治建设"
+        },
+        {
+          "key": "B",
+          "text": "经济建设"
+        },
+        {
+          "key": "C",
+          "text": "文化建设"
+        },
+        {
+          "key": "D",
+          "text": "社会建设"
+        }
+      ],
+      "answer": [
+        "D"
+      ],
+      "analysis": "",
+      "sourceDifficulty": "0.8-1.0 (易)",
+      "topic": "newera",
+      "keyPoint": false,
+      "hard": false,
+      "note": "把核心概念和对应表述一起记忆，再比较相近选项。",
+      "sourceWarning": ""
+    },
+    {
+      "id": "Q014",
+      "number": 14,
+      "type": "单选题",
+      "stem": "中共十一届三中全会后对毛泽东思想的历史地位作出科学评价的文献是( )。",
+      "options": [
+        {
+          "key": "A",
+          "text": "《解放思想,实事求是,团结一致向前看》"
+        },
+        {
+          "key": "B",
+          "text": "《关于建国以来党的若干历史问题的决议》"
+        },
+        {
+          "key": "C",
+          "text": "《全面开创社会主义现代化建设的新局面》"
+        },
+        {
+          "key": "D",
+          "text": "《关于社会主义精神文明建设的决议》"
+        }
+      ],
+      "answer": [
+        "B"
+      ],
+      "analysis": "",
+      "sourceDifficulty": "0.8-1.0 (易)",
+      "topic": "opening",
+      "keyPoint": true,
+      "hard": false,
+      "note": "把核心概念和对应表述一起记忆，再比较相近选项。",
+      "sourceWarning": ""
+    },
+    {
+      "id": "Q015",
+      "number": 15,
+      "type": "单选题",
+      "stem": "邓小平在( )作出对“三个有利于”标准的重要表述。",
+      "options": [
+        {
+          "key": "A",
+          "text": "党的十二大"
+        },
+        {
+          "key": "B",
+          "text": "党的十三大"
+        },
+        {
+          "key": "C",
+          "text": "党的十四大"
+        },
+        {
+          "key": "D",
+          "text": "1992年南方讲话"
+        }
+      ],
+      "answer": [
+        "D"
+      ],
+      "analysis": "",
+      "sourceDifficulty": "0.8-1.0 (易)",
+      "topic": "deng",
+      "keyPoint": true,
+      "hard": false,
+      "note": "“三个有利于”标准的重要表述对应1992年南方谈话。",
+      "sourceWarning": ""
+    },
+    {
+      "id": "Q016",
+      "number": 16,
+      "type": "单选题",
+      "stem": "1980年8月18日，邓小平在中共中央政治局扩大会议上作( )的讲话，指出领导制度、组织制度问题更带有根本性、全局性、稳定性和长期性，对现行制度存在的各种弊端必须进行改革。",
+      "options": [
+        {
+          "key": "A",
+          "text": "《党和国家领导制度的改革》"
+        },
+        {
+          "key": "B",
+          "text": "《坚持四项基本原则》"
+        },
+        {
+          "key": "C",
+          "text": "《中国共产党中央委员会关于建国以来党的若干历史问题的决议》"
+        },
+        {
+          "key": "D",
+          "text": "《关于建立老干部退休制度的决定》"
+        }
+      ],
+      "answer": [
+        "A"
+      ],
+      "analysis": "",
+      "sourceDifficulty": "0.8-1.0 (易)",
+      "topic": "governance",
+      "keyPoint": false,
+      "hard": true,
+      "note": "把时间、会议名称与改革举措配对记忆，注意题目限定的历史阶段。",
+      "sourceWarning": ""
+    },
+    {
+      "id": "Q017",
+      "number": 17,
+      "type": "单选题",
+      "stem": "中共( )第一次明确提出“中国特色社会主义理论体系”科学命题。",
+      "options": [
+        {
+          "key": "A",
+          "text": "十一届三中全会"
+        },
+        {
+          "key": "B",
+          "text": "十六大"
+        },
+        {
+          "key": "C",
+          "text": "十七大"
+        },
+        {
+          "key": "D",
+          "text": "十七届三中全会"
+        }
+      ],
+      "answer": [
+        "C"
+      ],
+      "analysis": "",
+      "sourceDifficulty": "0.8-1.0 (易)",
+      "topic": "theory",
+      "keyPoint": false,
+      "hard": false,
+      "note": "把核心概念和对应表述一起记忆，再比较相近选项。",
+      "sourceWarning": ""
+    },
+    {
+      "id": "Q018",
+      "number": 18,
+      "type": "单选题",
+      "stem": "邓小平理论活的灵魂和精髓是( )",
+      "options": [
+        {
+          "key": "A",
+          "text": "社会主义根本任务的理论"
+        },
+        {
+          "key": "B",
+          "text": "党的基本路线"
+        },
+        {
+          "key": "C",
+          "text": "解放思想、实事求是"
+        },
+        {
+          "key": "D",
+          "text": "“三个有利于”的标准"
+        }
+      ],
+      "answer": [
+        "C"
+      ],
+      "analysis": "",
+      "sourceDifficulty": "0.8-1.0 (易)",
+      "topic": "deng",
+      "keyPoint": true,
+      "hard": false,
+      "note": "理论精髓记“解放思想、实事求是”；不要混同基本路线或判断标准。",
+      "sourceWarning": ""
+    },
+    {
+      "id": "Q019",
+      "number": 19,
+      "type": "单选题",
+      "stem": "党在社会主义初级阶段基本路线的核心概括是( )",
+      "options": [
+        {
+          "key": "A",
+          "text": "三个代表、四个全面"
+        },
+        {
+          "key": "B",
+          "text": "一个中心、两个基本点"
+        },
+        {
+          "key": "C",
+          "text": "五位一体、六个坚持"
+        },
+        {
+          "key": "D",
+          "text": "两个维护、两个确立"
+        }
+      ],
+      "answer": [
+        "B"
+      ],
+      "analysis": "基本路线以经济建设为中心，坚持四项基本原则，坚持改革开放。",
+      "sourceDifficulty": "0.8-1.0 (易)",
+      "topic": "deng",
+      "keyPoint": true,
+      "hard": false,
+      "note": "一个中心：经济建设；两个基本点：四项基本原则、改革开放。",
+      "sourceWarning": ""
+    },
+    {
+      "id": "Q020",
+      "number": 20,
+      "type": "单选题",
+      "stem": "1984 年 5 月召开的( )正式批准了“一国两制”的构想，标志着这一科学思想正式成为和平统一祖国的基本国策。",
+      "options": [
+        {
+          "key": "A",
+          "text": "六届人大二次会议"
+        },
+        {
+          "key": "B",
+          "text": "六届人大三次会议"
+        },
+        {
+          "key": "C",
+          "text": "十二届三中全会"
+        },
+        {
+          "key": "D",
+          "text": "十二届四中全会"
+        }
+      ],
+      "answer": [
+        "A"
+      ],
+      "analysis": "",
+      "sourceDifficulty": "0.8-1.0 (易)",
+      "topic": "world",
+      "keyPoint": true,
+      "hard": false,
+      "note": "把时间、会议名称与改革举措配对记忆，注意题目限定的历史阶段。",
+      "sourceWarning": ""
+    },
+    {
+      "id": "Q021",
+      "number": 21,
+      "type": "单选题",
+      "stem": "1978年，中国共产党重新确立实事求是思想路线的会议是( )。",
+      "options": [
+        {
+          "key": "A",
+          "text": "中共十一届六中全会"
+        },
+        {
+          "key": "B",
+          "text": "中共十一届三中全会"
+        },
+        {
+          "key": "C",
+          "text": "中共十二届三中全会"
+        },
+        {
+          "key": "D",
+          "text": "中共十二届六中全会"
+        }
+      ],
+      "answer": [
+        "B"
+      ],
+      "analysis": "",
+      "sourceDifficulty": "0.8-1.0 (易)",
+      "topic": "opening",
+      "keyPoint": true,
+      "hard": false,
+      "note": "1978年对应十一届三中全会；注意会议的届次。",
+      "sourceWarning": ""
+    },
+    {
+      "id": "Q022",
+      "number": 22,
+      "type": "单选题",
+      "stem": "1983年10月12日，中共中央、国务院发出《关于实行政社分开建立乡政府的通知》。此后，建立乡、镇政府和各种合作经济形式的工作在全国展开，( )废除。",
+      "options": [
+        {
+          "key": "A",
+          "text": "合作社体制"
+        },
+        {
+          "key": "B",
+          "text": "人民公社体制"
+        },
+        {
+          "key": "C",
+          "text": "人民合作社体制"
+        },
+        {
+          "key": "D",
+          "text": "供销合作社体制"
+        }
+      ],
+      "answer": [
+        "B"
+      ],
+      "analysis": "",
+      "sourceDifficulty": "0.8-1.0 (易)",
+      "topic": "economy",
+      "keyPoint": false,
+      "hard": false,
+      "note": "把时间、会议名称与改革举措配对记忆，注意题目限定的历史阶段。",
+      "sourceWarning": ""
+    },
+    {
+      "id": "Q023",
+      "number": 23,
+      "type": "单选题",
+      "stem": "1997 年( )，我国恢复行使对香港的主权，标志着“一国两制”构想的巨大成功，标志着中国人民在完成祖国统一大业道路上迈出了重要的一步。",
+      "options": [
+        {
+          "key": "A",
+          "text": "6 月 1 日"
+        },
+        {
+          "key": "B",
+          "text": "7 月 1 日"
+        },
+        {
+          "key": "C",
+          "text": "8 月 1 日"
+        },
+        {
+          "key": "D",
+          "text": "10月1日"
+        }
+      ],
+      "answer": [
+        "B"
+      ],
+      "analysis": "",
+      "sourceDifficulty": "0.8-1.0 (易)",
+      "topic": "world",
+      "keyPoint": true,
+      "hard": false,
+      "note": "把时间、会议名称与改革举措配对记忆，注意题目限定的历史阶段。",
+      "sourceWarning": ""
+    },
+    {
+      "id": "Q024",
+      "number": 24,
+      "type": "单选题",
+      "stem": "社会主义初级阶段党的基本路线最主要的内容是“一个中心、两个基本点”，两个基本点是指( )",
+      "options": [
+        {
+          "key": "A",
+          "text": "坚持公有制和共同富裕"
+        },
+        {
+          "key": "B",
+          "text": "坚持四项基本原则和改革开放"
+        },
+        {
+          "key": "C",
+          "text": "坚持发展生产力和提高人民生活水平"
+        },
+        {
+          "key": "D",
+          "text": "坚持发展社会主义民主和法制"
+        }
+      ],
+      "answer": [
+        "B"
+      ],
+      "analysis": "",
+      "sourceDifficulty": "0.8-1.0 (易)",
+      "topic": "deng",
+      "keyPoint": true,
+      "hard": false,
+      "note": "“两个基本点”回答坚持四项基本原则和改革开放；不要混同经济建设这个中心。",
+      "sourceWarning": ""
+    },
+    {
+      "id": "Q025",
+      "number": 25,
+      "type": "单选题",
+      "stem": "发展是解决我国一切问题的基础和关键，发展必须是科学发展，必须坚定不移贯彻( )的新发展理念。",
+      "options": [
+        {
+          "key": "A",
+          "text": "创造、统筹、生态、开放、共享"
+        },
+        {
+          "key": "B",
+          "text": "创造、协调、生态、开放、共享"
+        },
+        {
+          "key": "C",
+          "text": "创新、统筹、绿色、开放、共享"
+        },
+        {
+          "key": "D",
+          "text": "创新、协调、绿色、开放、共享"
+        }
+      ],
+      "answer": [
+        "D"
+      ],
+      "analysis": "",
+      "sourceDifficulty": "0.8-1.0 (易)",
+      "topic": "newera",
+      "keyPoint": true,
+      "hard": false,
+      "note": "五个新发展理念按创新、协调、绿色、开放、共享记忆。",
+      "sourceWarning": ""
+    },
+    {
+      "id": "Q026",
+      "number": 26,
+      "type": "单选题",
+      "stem": "党的十六大报告科学作出了新世纪头( )年是我国一个重要战略机遇期的重大判断，提出了全面建设小康社会的奋斗目标。",
+      "options": [
+        {
+          "key": "A",
+          "text": "5"
+        },
+        {
+          "key": "B",
+          "text": "10"
+        },
+        {
+          "key": "C",
+          "text": "15"
+        },
+        {
+          "key": "D",
+          "text": "20"
+        }
+      ],
+      "answer": [
+        "D"
+      ],
+      "analysis": "",
+      "sourceDifficulty": "0.8-1.0 (易)",
+      "topic": "theory",
+      "keyPoint": false,
+      "hard": false,
+      "note": "把核心概念和对应表述一起记忆，再比较相近选项。",
+      "sourceWarning": ""
+    },
+    {
+      "id": "Q027",
+      "number": 27,
+      "type": "单选题",
+      "stem": "在环保工作中,把预防为主、( )放在首位。",
+      "options": [
+        {
+          "key": "A",
+          "text": "及时治理"
+        },
+        {
+          "key": "B",
+          "text": "有偿治理"
+        },
+        {
+          "key": "C",
+          "text": "源头治理"
+        },
+        {
+          "key": "D",
+          "text": "政府治理"
+        }
+      ],
+      "answer": [
+        "C"
+      ],
+      "analysis": "",
+      "sourceDifficulty": "0.8-1.0 (易)",
+      "topic": "society",
+      "keyPoint": false,
+      "hard": false,
+      "note": "把核心概念和对应表述一起记忆，再比较相近选项。",
+      "sourceWarning": ""
+    },
+    {
+      "id": "Q028",
+      "number": 28,
+      "type": "单选题",
+      "stem": "( )4月17日，中国恢复在国际货币基金组织的合法席位。",
+      "options": [
+        {
+          "key": "A",
+          "text": "1978年"
+        },
+        {
+          "key": "B",
+          "text": "1979年"
+        },
+        {
+          "key": "C",
+          "text": "1980年"
+        },
+        {
+          "key": "D",
+          "text": "1981年"
+        }
+      ],
+      "answer": [
+        "C"
+      ],
+      "analysis": "",
+      "sourceDifficulty": "0.8-1.0 (易)",
+      "topic": "world",
+      "keyPoint": false,
+      "hard": false,
+      "note": "把核心概念和对应表述一起记忆，再比较相近选项。",
+      "sourceWarning": ""
+    },
+    {
+      "id": "Q029",
+      "number": 29,
+      "type": "单选题",
+      "stem": "1993年党的十四届三中全会通过的决定聚焦于( )",
+      "options": [
+        {
+          "key": "A",
+          "text": "恢复人民公社体制"
+        },
+        {
+          "key": "B",
+          "text": "停止价格改革"
+        },
+        {
+          "key": "C",
+          "text": "取消企业自主权"
+        },
+        {
+          "key": "D",
+          "text": "建立社会主义市场经济体制若干问题"
+        }
+      ],
+      "answer": [
+        "D"
+      ],
+      "analysis": "该决定勾画了社会主义市场经济体制基本框架。",
+      "sourceDifficulty": "0.8-1.0 (易)",
+      "topic": "society",
+      "keyPoint": true,
+      "hard": false,
+      "note": "1992年十四大明确目标，1993年十四届三中全会将建立社会主义市场经济体制具体化。",
+      "sourceWarning": ""
+    },
+    {
+      "id": "Q030",
+      "number": 30,
+      "type": "单选题",
+      "stem": "有关深入推进“三去一降一补”，下列说法错误的是( )。",
+      "options": [
+        {
+          "key": "A",
+          "text": "去产能、去库存"
+        },
+        {
+          "key": "B",
+          "text": "去杠杆"
+        },
+        {
+          "key": "C",
+          "text": "降成本"
+        },
+        {
+          "key": "D",
+          "text": "补效益"
+        }
+      ],
+      "answer": [
+        "D"
+      ],
+      "analysis": "",
+      "sourceDifficulty": "0.8-1.0 (易)",
+      "topic": "newera",
+      "keyPoint": false,
+      "hard": true,
+      "note": "先圈出否定词，再按来源标准答案判断，避免把错误选项背成事实。",
+      "sourceWarning": ""
+    },
+    {
+      "id": "Q031",
+      "number": 31,
+      "type": "单选题",
+      "stem": "供给侧结构性改革的主攻方向是( )",
+      "options": [
+        {
+          "key": "A",
+          "text": "单纯扩大低端产能"
+        },
+        {
+          "key": "B",
+          "text": "完全停止需求管理"
+        },
+        {
+          "key": "C",
+          "text": "提高供给体系质量"
+        },
+        {
+          "key": "D",
+          "text": "取消产业升级"
+        }
+      ],
+      "answer": [
+        "C"
+      ],
+      "analysis": "供给侧结构性改革推动经济发展质量变革、效率变革、动力变革。",
+      "sourceDifficulty": "0.8-1.0 (易)",
+      "topic": "economy",
+      "keyPoint": false,
+      "hard": false,
+      "note": "把核心概念和对应表述一起记忆，再比较相近选项。",
+      "sourceWarning": ""
+    },
+    {
+      "id": "Q032",
+      "number": 32,
+      "type": "单选题",
+      "stem": "2000年1月13日，中共中央、国务院印发《关于转发国家发展计划委员会《关于实施( )战略初步设想的汇报》的通知》。1月19日至22日，国务院召开会议，部署重大的区域开发战略，标志着( )战略进入实施阶段。",
+      "options": [
+        {
+          "key": "A",
+          "text": "中部崛起，中部崛起"
+        },
+        {
+          "key": "B",
+          "text": "东北老工业基地振兴，东北老工业基地振兴"
+        },
+        {
+          "key": "C",
+          "text": "西部大开发，西部大开发"
+        },
+        {
+          "key": "D",
+          "text": "东部地区率先发展，东部地区率先发展"
+        }
+      ],
+      "answer": [
+        "C"
+      ],
+      "analysis": "",
+      "sourceDifficulty": "0.8-1.0 (易)",
+      "topic": "society",
+      "keyPoint": false,
+      "hard": false,
+      "note": "把时间、会议名称与改革举措配对记忆，注意题目限定的历史阶段。",
+      "sourceWarning": ""
+    },
+    {
+      "id": "Q033",
+      "number": 33,
+      "type": "单选题",
+      "stem": "改革开放初期个体经济、私营经济的发展体现了( )",
+      "options": [
+        {
+          "key": "A",
+          "text": "单一公有制绝对化"
+        },
+        {
+          "key": "B",
+          "text": "资本主义制度恢复"
+        },
+        {
+          "key": "C",
+          "text": "农业合作化重启"
+        },
+        {
+          "key": "D",
+          "text": "所有制结构的探索和调整"
+        }
+      ],
+      "answer": [
+        "D"
+      ],
+      "analysis": "改革开放推动形成以公有制为主体、多种所有制经济共同发展的格局。",
+      "sourceDifficulty": "0.8-1.0 (易)",
+      "topic": "society",
+      "keyPoint": false,
+      "hard": false,
+      "note": "把核心概念和对应表述一起记忆，再比较相近选项。",
+      "sourceWarning": ""
+    },
+    {
+      "id": "Q034",
+      "number": 34,
+      "type": "单选题",
+      "stem": "中国于( )加入世界贸易组织。",
+      "options": [
+        {
+          "key": "A",
+          "text": "2001年11月11日"
+        },
+        {
+          "key": "B",
+          "text": "2001年12月11日"
+        },
+        {
+          "key": "C",
+          "text": "2002年11月11日"
+        },
+        {
+          "key": "D",
+          "text": "2002年12月11日"
+        }
+      ],
+      "answer": [
+        "B"
+      ],
+      "analysis": "",
+      "sourceDifficulty": "0.8-1.0 (易)",
+      "topic": "world",
+      "keyPoint": true,
+      "hard": false,
+      "note": "把核心概念和对应表述一起记忆，再比较相近选项。",
+      "sourceWarning": ""
+    },
+    {
+      "id": "Q035",
+      "number": 35,
+      "type": "单选题",
+      "stem": "脱贫攻坚中体现精准要求的基本方略是( )",
+      "options": [
+        {
+          "key": "A",
+          "text": "平均扶贫、平均脱贫"
+        },
+        {
+          "key": "B",
+          "text": "粗放扶贫、粗放脱贫"
+        },
+        {
+          "key": "C",
+          "text": "临时扶贫、临时脱贫"
+        },
+        {
+          "key": "D",
+          "text": "精准扶贫、精准脱贫"
+        }
+      ],
+      "answer": [
+        "D"
+      ],
+      "analysis": "精准扶贫精准脱贫提高了扶贫工作的针对性和实效性。",
+      "sourceDifficulty": "0.8-1.0 (易)",
+      "topic": "newera",
+      "keyPoint": false,
+      "hard": false,
+      "note": "把核心概念和对应表述一起记忆，再比较相近选项。",
+      "sourceWarning": ""
+    },
+    {
+      "id": "Q036",
+      "number": 36,
+      "type": "单选题",
+      "stem": "建设中国特色社会主义的总任务是( )。",
+      "options": [
+        {
+          "key": "A",
+          "text": "实现社会主义现代化和中华民族伟大复兴"
+        },
+        {
+          "key": "B",
+          "text": "社会主义初级阶段"
+        },
+        {
+          "key": "C",
+          "text": "完成经济建设"
+        },
+        {
+          "key": "D",
+          "text": "全面建成小康社会"
+        }
+      ],
+      "answer": [
+        "A"
+      ],
+      "analysis": "",
+      "sourceDifficulty": "0.8-1.0 (易)",
+      "topic": "theory",
+      "keyPoint": false,
+      "hard": true,
+      "note": "把核心概念和对应表述一起记忆，再比较相近选项。",
+      "sourceWarning": ""
+    },
+    {
+      "id": "Q037",
+      "number": 37,
+      "type": "单选题",
+      "stem": "作为改革开放的一个标志性事件，1978年5月11日，《光明日报》刊登题为( )的特约评论员文章。",
+      "options": [
+        {
+          "key": "A",
+          "text": "《实践是检验真理的唯一标准》"
+        },
+        {
+          "key": "B",
+          "text": "《论十大关系》"
+        },
+        {
+          "key": "C",
+          "text": "《反对本本主义》"
+        },
+        {
+          "key": "D",
+          "text": "《关于正确处理人民内部矛盾的问题》"
+        }
+      ],
+      "answer": [
+        "A"
+      ],
+      "analysis": "",
+      "sourceDifficulty": "0.8-1.0 (易)",
+      "topic": "opening",
+      "keyPoint": true,
+      "hard": false,
+      "note": "1978年5月11日是真理标准讨论的重要节点；12月再记十一届三中全会。",
+      "sourceWarning": ""
+    },
+    {
+      "id": "Q038",
+      "number": 38,
+      "type": "单选题",
+      "stem": "改革开放后的社会主义实践探索是对前一个时期探索的( )",
+      "options": [
+        {
+          "key": "A",
+          "text": "坚持、改革"
+        },
+        {
+          "key": "B",
+          "text": "改革、发展"
+        },
+        {
+          "key": "C",
+          "text": "坚持、发展"
+        },
+        {
+          "key": "D",
+          "text": "坚持、改革、发展"
+        }
+      ],
+      "answer": [
+        "D"
+      ],
+      "analysis": "",
+      "sourceDifficulty": "0.8-1.0 (易)",
+      "topic": "opening",
+      "keyPoint": false,
+      "hard": false,
+      "note": "把核心概念和对应表述一起记忆，再比较相近选项。",
+      "sourceWarning": ""
+    },
+    {
+      "id": "Q039",
+      "number": 39,
+      "type": "单选题",
+      "stem": "2001 年 12 月 11 日，中国正式加入世界贸易组织(WTO)，成为第( )个成员。",
+      "options": [
+        {
+          "key": "A",
+          "text": "133"
+        },
+        {
+          "key": "B",
+          "text": "143"
+        },
+        {
+          "key": "C",
+          "text": "153"
+        },
+        {
+          "key": "D",
+          "text": "155"
+        }
+      ],
+      "answer": [
+        "B"
+      ],
+      "analysis": "",
+      "sourceDifficulty": "0.8-1.0 (易)",
+      "topic": "world",
+      "keyPoint": true,
+      "hard": false,
+      "note": "加入WTO同时记三个要素：2001年、12月11日、第143个成员。",
+      "sourceWarning": ""
+    },
+    {
+      "id": "Q040",
+      "number": 40,
+      "type": "单选题",
+      "stem": "2021年7月1日，党中央庄严宣告我国实现了( )",
+      "options": [
+        {
+          "key": "A",
+          "text": "第二个百年奋斗目标"
+        },
+        {
+          "key": "B",
+          "text": "第一个百年奋斗目标"
+        },
+        {
+          "key": "C",
+          "text": "社会主义初级阶段结束"
+        },
+        {
+          "key": "D",
+          "text": "世界贸易组织创始成员资格"
+        }
+      ],
+      "answer": [
+        "B"
+      ],
+      "analysis": "庆祝中国共产党成立100周年大会上宣告全面建成小康社会。",
+      "sourceDifficulty": "0.8-1.0 (易)",
+      "topic": "society",
+      "keyPoint": false,
+      "hard": false,
+      "note": "把时间、会议名称与改革举措配对记忆，注意题目限定的历史阶段。",
+      "sourceWarning": ""
+    },
+    {
+      "id": "Q041",
+      "number": 41,
+      "type": "单选题",
+      "stem": "在纪念红军长征胜利70周年大会上，胡锦涛主席首次将我军优良传统精辟概括为( )。",
+      "options": [
+        {
+          "key": "A",
+          "text": "“高举旗帜、听党指挥、服务人民”"
+        },
+        {
+          "key": "B",
+          "text": "“高举旗帜、听党指挥、履行使命”"
+        },
+        {
+          "key": "C",
+          "text": "“听党指挥、服务人民、英勇善战”"
+        },
+        {
+          "key": "D",
+          "text": "“听党指挥、能打胜仗、作风优良”"
+        }
+      ],
+      "answer": [
+        "C"
+      ],
+      "analysis": "",
+      "sourceDifficulty": "0.8-1.0 (易)",
+      "topic": "theory",
+      "keyPoint": false,
+      "hard": false,
+      "note": "把核心概念和对应表述一起记忆，再比较相近选项。",
+      "sourceWarning": ""
+    },
+    {
+      "id": "Q042",
+      "number": 42,
+      "type": "单选题",
+      "stem": "中共十一届三中全会的中心议题是讨论把党的工作重点转移到( )上来。",
+      "options": [
+        {
+          "key": "A",
+          "text": "社会主义建设"
+        },
+        {
+          "key": "B",
+          "text": "社会主义发展"
+        },
+        {
+          "key": "C",
+          "text": "社会主义经济建设"
+        },
+        {
+          "key": "D",
+          "text": "社会主义现代化建设"
+        }
+      ],
+      "answer": [
+        "C"
+      ],
+      "analysis": "",
+      "sourceDifficulty": "0.8-1.0 (易)",
+      "topic": "opening",
+      "keyPoint": true,
+      "hard": false,
+      "note": "把核心概念和对应表述一起记忆，再比较相近选项。",
+      "sourceWarning": ""
+    },
+    {
+      "id": "Q043",
+      "number": 43,
+      "type": "单选题",
+      "stem": "我国农村改革中“大包干”典型发生在( )",
+      "options": [
+        {
+          "key": "A",
+          "text": "广东深圳蛇口"
+        },
+        {
+          "key": "B",
+          "text": "安徽凤阳小岗村"
+        },
+        {
+          "key": "C",
+          "text": "上海浦东新区"
+        },
+        {
+          "key": "D",
+          "text": "海南洋浦港"
+        }
+      ],
+      "answer": [
+        "B"
+      ],
+      "analysis": "小岗村“大包干”成为农村改革的重要标志性事件。",
+      "sourceDifficulty": "0.8-1.0 (易)",
+      "topic": "economy",
+      "keyPoint": false,
+      "hard": false,
+      "note": "把核心概念和对应表述一起记忆，再比较相近选项。",
+      "sourceWarning": ""
+    },
+    {
+      "id": "Q044",
+      "number": 44,
+      "type": "单选题",
+      "stem": "香港回归祖国的时间是( )",
+      "options": [
+        {
+          "key": "A",
+          "text": "1999年12月20日"
+        },
+        {
+          "key": "B",
+          "text": "1997年7月1日"
+        },
+        {
+          "key": "C",
+          "text": "2001年12月11日"
+        },
+        {
+          "key": "D",
+          "text": "1984年10月1日"
+        }
+      ],
+      "answer": [
+        "B"
+      ],
+      "analysis": "香港回归是“一国两制”伟大构想的重要实践。",
+      "sourceDifficulty": "0.8-1.0 (易)",
+      "topic": "world",
+      "keyPoint": true,
+      "hard": false,
+      "note": "香港回归：1997年7月1日；澳门回归：1999年12月20日。",
+      "sourceWarning": ""
+    },
+    {
+      "id": "Q045",
+      "number": 45,
+      "type": "单选题",
+      "stem": "中国加入世界贸易组织主要体现了( )",
+      "options": [
+        {
+          "key": "A",
+          "text": "彻底放弃国内市场调控"
+        },
+        {
+          "key": "B",
+          "text": "停止对外贸易往来"
+        },
+        {
+          "key": "C",
+          "text": "封闭国内服务业"
+        },
+        {
+          "key": "D",
+          "text": "主动参与经济全球化竞争与合作"
+        }
+      ],
+      "answer": [
+        "D"
+      ],
+      "analysis": "加入WTO推动我国更深层次参与国际分工和规则体系。",
+      "sourceDifficulty": "0.8-1.0 (易)",
+      "topic": "world",
+      "keyPoint": true,
+      "hard": false,
+      "note": "把核心概念和对应表述一起记忆，再比较相近选项。",
+      "sourceWarning": ""
+    },
+    {
+      "id": "Q046",
+      "number": 46,
+      "type": "单选题",
+      "stem": "1978年12月18日，中国共产党召开( )，开启了改革开放和社会主义现代化的伟大征程。",
+      "options": [
+        {
+          "key": "A",
+          "text": "中共十一届三中全会"
+        },
+        {
+          "key": "B",
+          "text": "中共十三届三中全会"
+        },
+        {
+          "key": "C",
+          "text": "中共十四届三中全会"
+        },
+        {
+          "key": "D",
+          "text": "中共十八届三中全会"
+        }
+      ],
+      "answer": [
+        "A"
+      ],
+      "analysis": "",
+      "sourceDifficulty": "0.8-1.0 (易)",
+      "topic": "opening",
+      "keyPoint": true,
+      "hard": false,
+      "note": "1978年12月18日开幕的会议是十一届三中全会。",
+      "sourceWarning": ""
+    },
+    {
+      "id": "Q047",
+      "number": 47,
+      "type": "单选题",
+      "stem": "1988年，中共中央、国务院决定建立的经济特区是( )。",
+      "options": [
+        {
+          "key": "A",
+          "text": "深圳经济特区"
+        },
+        {
+          "key": "B",
+          "text": "珠海经济特区"
+        },
+        {
+          "key": "C",
+          "text": "厦门经济特区"
+        },
+        {
+          "key": "D",
+          "text": "海南经济特区"
+        }
+      ],
+      "answer": [
+        "D"
+      ],
+      "analysis": "",
+      "sourceDifficulty": "0.8-1.0 (易)",
+      "topic": "world",
+      "keyPoint": false,
+      "hard": false,
+      "note": "把时间、会议名称与改革举措配对记忆，注意题目限定的历史阶段。",
+      "sourceWarning": ""
+    },
+    {
+      "id": "Q048",
+      "number": 48,
+      "type": "单选题",
+      "stem": "《改革开放简史》的基本篇幅结构是( )",
+      "options": [
+        {
+          "key": "A",
+          "text": "6章40节、约20万字"
+        },
+        {
+          "key": "B",
+          "text": "7章44节、约26万字"
+        },
+        {
+          "key": "C",
+          "text": "8章39节、约22万字"
+        },
+        {
+          "key": "D",
+          "text": "10章50节、约30万字"
+        }
+      ],
+      "answer": [
+        "B"
+      ],
+      "analysis": "公开出版信息显示，该书共7章44节，约26万字。",
+      "sourceDifficulty": "0.8-1.0 (易)",
+      "topic": "opening",
+      "keyPoint": false,
+      "hard": false,
+      "note": "把核心概念和对应表述一起记忆，再比较相近选项。",
+      "sourceWarning": ""
+    },
+    {
+      "id": "Q049",
+      "number": 49,
+      "type": "单选题",
+      "stem": "《改革开放简史》命题学习中最应牢牢把握的主线是( )",
+      "options": [
+        {
+          "key": "A",
+          "text": "封建王朝更替过程"
+        },
+        {
+          "key": "B",
+          "text": "改革开放和中国特色社会主义发展历程"
+        },
+        {
+          "key": "C",
+          "text": "古代丝绸之路贸易史"
+        },
+        {
+          "key": "D",
+          "text": "世界近代殖民扩张史"
+        }
+      ],
+      "answer": [
+        "B"
+      ],
+      "analysis": "该课程以改革开放以来党领导人民开创、坚持、发展中国特色社会主义的历史进程为主线。",
+      "sourceDifficulty": "0.8-1.0 (易)",
+      "topic": "opening",
+      "keyPoint": false,
+      "hard": false,
+      "note": "把核心概念和对应表述一起记忆，再比较相近选项。",
+      "sourceWarning": ""
+    },
+    {
+      "id": "Q050",
+      "number": 50,
+      "type": "单选题",
+      "stem": "1979年4月5日-28日，中共中央召开工作会议，决定对国民经济实行( )的方针。",
+      "options": [
+        {
+          "key": "A",
+          "text": "巩固、提高、改革、调整"
+        },
+        {
+          "key": "B",
+          "text": "调整、改革、整顿、提高"
+        },
+        {
+          "key": "C",
+          "text": "改革、生产、提高、调整"
+        },
+        {
+          "key": "D",
+          "text": "调整、巩固、充实、提高"
+        }
+      ],
+      "answer": [
+        "B"
+      ],
+      "analysis": "",
+      "sourceDifficulty": "0.8-1.0 (易)",
+      "topic": "economy",
+      "keyPoint": false,
+      "hard": false,
+      "note": "把时间、会议名称与改革举措配对记忆，注意题目限定的历史阶段。",
+      "sourceWarning": ""
+    },
+    {
+      "id": "Q051",
+      "number": 51,
+      "type": "单选题",
+      "stem": "中国(上海)自由贸易试验区设立于( )",
+      "options": [
+        {
+          "key": "A",
+          "text": "1980年"
+        },
+        {
+          "key": "B",
+          "text": "2013年"
+        },
+        {
+          "key": "C",
+          "text": "1990年"
+        },
+        {
+          "key": "D",
+          "text": "2021年"
+        }
+      ],
+      "answer": [
+        "B"
+      ],
+      "analysis": "上海自贸试验区是新时代制度型开放的重要探索。",
+      "sourceDifficulty": "0.8-1.0 (易)",
+      "topic": "world",
+      "keyPoint": false,
+      "hard": false,
+      "note": "把核心概念和对应表述一起记忆，再比较相近选项。",
+      "sourceWarning": ""
+    },
+    {
+      "id": "Q052",
+      "number": 52,
+      "type": "单选题",
+      "stem": "2008 年 9 月，我国神舟七号载人航天飞行取得圆满成 功。这标志着我国载人航天工程“三步走战略”的第二步取得 突破性进展，我国由此成为世界上( )独立掌握空间出舱关 键技术的国家。",
+      "options": [
+        {
+          "key": "A",
+          "text": "第二个"
+        },
+        {
+          "key": "B",
+          "text": "第三个"
+        },
+        {
+          "key": "C",
+          "text": "第四个"
+        },
+        {
+          "key": "D",
+          "text": "第一个"
+        }
+      ],
+      "answer": [
+        "B"
+      ],
+      "analysis": "",
+      "sourceDifficulty": "0.8-1.0 (易)",
+      "topic": "society",
+      "keyPoint": false,
+      "hard": false,
+      "note": "把时间、会议名称与改革举措配对记忆，注意题目限定的历史阶段。",
+      "sourceWarning": ""
+    },
+    {
+      "id": "Q053",
+      "number": 53,
+      "type": "单选题",
+      "stem": "改革开放被概括为决定当代中国命运的( )",
+      "options": [
+        {
+          "key": "A",
+          "text": "唯一工业政策"
+        },
+        {
+          "key": "B",
+          "text": "临时应急办法"
+        },
+        {
+          "key": "C",
+          "text": "关键一招"
+        },
+        {
+          "key": "D",
+          "text": "地方局部试验"
+        }
+      ],
+      "answer": [
+        "C"
+      ],
+      "analysis": "这一论断高度概括了改革开放的历史地位。",
+      "sourceDifficulty": "0.8-1.0 (易)",
+      "topic": "opening",
+      "keyPoint": false,
+      "hard": false,
+      "note": "把核心概念和对应表述一起记忆，再比较相近选项。",
+      "sourceWarning": ""
+    },
+    {
+      "id": "Q054",
+      "number": 54,
+      "type": "单选题",
+      "stem": "新时代反腐败斗争强调一体推进( )",
+      "options": [
+        {
+          "key": "A",
+          "text": "不知腐、不会腐、不问腐"
+        },
+        {
+          "key": "B",
+          "text": "只查小案、不查大案"
+        },
+        {
+          "key": "C",
+          "text": "只重教育、不重制度"
+        },
+        {
+          "key": "D",
+          "text": "不敢腐、不能腐、不想腐"
+        }
+      ],
+      "answer": [
+        "D"
+      ],
+      "analysis": "一体推进“三不腐”体现标本兼治。",
+      "sourceDifficulty": "0.8-1.0 (易)",
+      "topic": "governance",
+      "keyPoint": false,
+      "hard": false,
+      "note": "把核心概念和对应表述一起记忆，再比较相近选项。",
+      "sourceWarning": ""
+    },
+    {
+      "id": "Q055",
+      "number": 55,
+      "type": "单选题",
+      "stem": "邓小平理论是以邓小平为主要代表的中国共产党人立足中国又面向世界，总结历史又正视现实、放眼未来，把马克思主义基本原理同中国的国情和时代特征结合起来，在研究新情况、解决新问题的过程中形成发展起来的。确立邓小平理论为党的指导思想并写入党章的会议是( )",
+      "options": [
+        {
+          "key": "A",
+          "text": "十三大"
+        },
+        {
+          "key": "B",
+          "text": "十四大"
+        },
+        {
+          "key": "C",
+          "text": "十五大"
+        },
+        {
+          "key": "D",
+          "text": "十六大"
+        }
+      ],
+      "answer": [
+        "C"
+      ],
+      "analysis": "",
+      "sourceDifficulty": "0.8-1.0 (易)",
+      "topic": "deng",
+      "keyPoint": true,
+      "hard": false,
+      "note": "党的十五大，1997年，邓小平理论写入党章。",
+      "sourceWarning": ""
+    },
+    {
+      "id": "Q056",
+      "number": 56,
+      "type": "单选题",
+      "stem": "1988年党中央作出的重大开放举措是( )",
+      "options": [
+        {
+          "key": "A",
+          "text": "设立上海自由贸易试验区"
+        },
+        {
+          "key": "B",
+          "text": "开放全部内陆县城"
+        },
+        {
+          "key": "C",
+          "text": "设立海南省并建立海南经济特区"
+        },
+        {
+          "key": "D",
+          "text": "设立雄安新区"
+        }
+      ],
+      "answer": [
+        "C"
+      ],
+      "analysis": "海南成为我国最大的经济特区。",
+      "sourceDifficulty": "0.8-1.0 (易)",
+      "topic": "world",
+      "keyPoint": false,
+      "hard": false,
+      "note": "把时间、会议名称与改革举措配对记忆，注意题目限定的历史阶段。",
+      "sourceWarning": ""
+    },
+    {
+      "id": "Q057",
+      "number": 57,
+      "type": "单选题",
+      "stem": "1984年，中共十二届三中全会制定通过了( )。",
+      "options": [
+        {
+          "key": "A",
+          "text": "《关于加快农业发展若干问题的决定》"
+        },
+        {
+          "key": "B",
+          "text": "《关于经济体制改革的决定》"
+        },
+        {
+          "key": "C",
+          "text": "《关于科技体制改革的决定》"
+        },
+        {
+          "key": "D",
+          "text": "《关于教育体制改革的决定》"
+        }
+      ],
+      "answer": [
+        "B"
+      ],
+      "analysis": "",
+      "sourceDifficulty": "0.8-1.0 (易)",
+      "topic": "society",
+      "keyPoint": true,
+      "hard": false,
+      "note": "1984年十二届三中全会通过《关于经济体制改革的决定》，重点转向城市。",
+      "sourceWarning": ""
+    },
+    {
+      "id": "Q058",
+      "number": 58,
+      "type": "单选题",
+      "stem": "1994 年 9 月 25 日至 28 日，( )通过《中共中央关于加强党的建设几个重大问题的决定》，把党的建设提到新的伟大工程高度，明确了党的建设的总目标和总任务。",
+      "options": [
+        {
+          "key": "A",
+          "text": "党的十四届二中全会"
+        },
+        {
+          "key": "B",
+          "text": "党的十四届三中全会"
+        },
+        {
+          "key": "C",
+          "text": "党的十四届四中全会"
+        },
+        {
+          "key": "D",
+          "text": "党的十四届五中全会"
+        }
+      ],
+      "answer": [
+        "C"
+      ],
+      "analysis": "",
+      "sourceDifficulty": "0.8-1.0 (易)",
+      "topic": "governance",
+      "keyPoint": true,
+      "hard": true,
+      "note": "把时间、会议名称与改革举措配对记忆，注意题目限定的历史阶段。",
+      "sourceWarning": ""
+    },
+    {
+      "id": "Q059",
+      "number": 59,
+      "type": "单选题",
+      "stem": "2002 年 11 月，党的十六大提出全面建设( )的奋斗目标，把“三个代表”重要思想同马克思列宁主义、毛泽东思想、邓小平理论一道确立为党必须长期坚持的指导思想。",
+      "options": [
+        {
+          "key": "A",
+          "text": "小康社会"
+        },
+        {
+          "key": "B",
+          "text": "法治社会"
+        },
+        {
+          "key": "C",
+          "text": "和谐社会"
+        },
+        {
+          "key": "D",
+          "text": "现代化强国"
+        }
+      ],
+      "answer": [
+        "A"
+      ],
+      "analysis": "",
+      "sourceDifficulty": "0.8-1.0 (易)",
+      "topic": "theory",
+      "keyPoint": false,
+      "hard": false,
+      "note": "把时间、会议名称与改革举措配对记忆，注意题目限定的历史阶段。",
+      "sourceWarning": ""
+    },
+    {
+      "id": "Q060",
+      "number": 60,
+      "type": "单选题",
+      "stem": "2006年，全国范围内取消农业税，亿万农民彻底告别了在中国历史上延续了( )多年的皇粮国税。",
+      "options": [
+        {
+          "key": "A",
+          "text": "2500"
+        },
+        {
+          "key": "B",
+          "text": "2600"
+        },
+        {
+          "key": "C",
+          "text": "2700"
+        },
+        {
+          "key": "D",
+          "text": "2800"
+        }
+      ],
+      "answer": [
+        "B"
+      ],
+      "analysis": "",
+      "sourceDifficulty": "0.8-1.0 (易)",
+      "topic": "economy",
+      "keyPoint": false,
+      "hard": false,
+      "note": "把时间、会议名称与改革举措配对记忆，注意题目限定的历史阶段。",
+      "sourceWarning": ""
+    },
+    {
+      "id": "Q061",
+      "number": 61,
+      "type": "单选题",
+      "stem": "经济建设是全党的中心工作，坚持以经济建设为中心不动摇，就必须坚持以经济体制改革为重点不动摇，当前，我国深化体制改革的重点是( )",
+      "options": [
+        {
+          "key": "A",
+          "text": "建立更加有效的区域协调发展新机制"
+        },
+        {
+          "key": "B",
+          "text": "扩大优质增量供给，实现供需动态平衡"
+        },
+        {
+          "key": "C",
+          "text": "加快培育国际经济合作和竞争新优势"
+        },
+        {
+          "key": "D",
+          "text": "完善产权制度和要素市场化配置"
+        }
+      ],
+      "answer": [
+        "D"
+      ],
+      "analysis": "",
+      "sourceDifficulty": "0.8-1.0 (易)",
+      "topic": "economy",
+      "keyPoint": false,
+      "hard": false,
+      "note": "把核心概念和对应表述一起记忆，再比较相近选项。",
+      "sourceWarning": ""
+    },
+    {
+      "id": "Q062",
+      "number": 62,
+      "type": "单选题",
+      "stem": "习近平在中共十九大报告中指出:我们呼吁各国人民同心协力，构建人类命运共同体，建设( )的世界。",
+      "options": [
+        {
+          "key": "A",
+          "text": "持久和平、普遍安全、共同繁荣、开放包容、公平正义"
+        },
+        {
+          "key": "B",
+          "text": "持久和平、普遍安全、共同繁荣、公平正义、清洁美丽"
+        },
+        {
+          "key": "C",
+          "text": "持久和平、普遍安全、共同繁荣、开放包容、清洁美丽"
+        },
+        {
+          "key": "D",
+          "text": "持久和平、普遍安全、公平正义、开放包容、清洁美丽"
+        }
+      ],
+      "answer": [
+        "C"
+      ],
+      "analysis": "",
+      "sourceDifficulty": "0.8-1.0 (易)",
+      "topic": "newera",
+      "keyPoint": false,
+      "hard": false,
+      "note": "把核心概念和对应表述一起记忆，再比较相近选项。",
+      "sourceWarning": ""
+    },
+    {
+      "id": "Q063",
+      "number": 63,
+      "type": "单选题",
+      "stem": "改革开放后我国分配制度逐步形成的格局是( )",
+      "options": [
+        {
+          "key": "A",
+          "text": "平均主义单一分配"
+        },
+        {
+          "key": "B",
+          "text": "按劳分配为主体、多种分配方式并存"
+        },
+        {
+          "key": "C",
+          "text": "只按资本分配"
+        },
+        {
+          "key": "D",
+          "text": "取消劳动报酬"
+        }
+      ],
+      "answer": [
+        "B"
+      ],
+      "analysis": "分配制度改革与社会主义初级阶段基本经济制度相适应。",
+      "sourceDifficulty": "0.8-1.0 (易)",
+      "topic": "economy",
+      "keyPoint": false,
+      "hard": false,
+      "note": "把核心概念和对应表述一起记忆，再比较相近选项。",
+      "sourceWarning": ""
+    },
+    {
+      "id": "Q064",
+      "number": 64,
+      "type": "单选题",
+      "stem": "中央八项规定出台的直接指向是( )",
+      "options": [
+        {
+          "key": "A",
+          "text": "扩大铺张浪费"
+        },
+        {
+          "key": "B",
+          "text": "取消群众路线"
+        },
+        {
+          "key": "C",
+          "text": "改进工作作风、密切联系群众"
+        },
+        {
+          "key": "D",
+          "text": "削弱纪律约束"
+        }
+      ],
+      "answer": [
+        "C"
+      ],
+      "analysis": "中央八项规定成为新时代全面从严治党的切入口。",
+      "sourceDifficulty": "0.8-1.0 (易)",
+      "topic": "governance",
+      "keyPoint": false,
+      "hard": false,
+      "note": "把核心概念和对应表述一起记忆，再比较相近选项。",
+      "sourceWarning": ""
+    },
+    {
+      "id": "Q065",
+      "number": 65,
+      "type": "单选题",
+      "stem": "邓小平说:“在改革中，我们始终坚持两条根本原则，一是以社会主义公有制经济为主体，一是共同富裕。”在社会主义条件下，最终实现共同富裕的手段是( )",
+      "options": [
+        {
+          "key": "A",
+          "text": "消灭剥削、消除两极分化"
+        },
+        {
+          "key": "B",
+          "text": "阶级斗争"
+        },
+        {
+          "key": "C",
+          "text": "向苏联模式过渡"
+        },
+        {
+          "key": "D",
+          "text": "不断提高公有化的程度"
+        }
+      ],
+      "answer": [
+        "A"
+      ],
+      "analysis": "",
+      "sourceDifficulty": "0.8-1.0 (易)",
+      "topic": "deng",
+      "keyPoint": true,
+      "hard": true,
+      "note": "把核心概念和对应表述一起记忆，再比较相近选项。",
+      "sourceWarning": ""
+    },
+    {
+      "id": "Q066",
+      "number": 66,
+      "type": "单选题",
+      "stem": "改革的实质就是( )",
+      "options": [
+        {
+          "key": "A",
+          "text": "从根本上改变束缚我国生产力发展的经济体制"
+        },
+        {
+          "key": "B",
+          "text": "对社会各个方面要进行根本性变革"
+        },
+        {
+          "key": "C",
+          "text": "从根本上改变束缚我国生产力发展的政治体制"
+        },
+        {
+          "key": "D",
+          "text": "从根本上改变我国的社会制度"
+        }
+      ],
+      "answer": [
+        "A"
+      ],
+      "analysis": "",
+      "sourceDifficulty": "0.8-1.0 (易)",
+      "topic": "deng",
+      "keyPoint": false,
+      "hard": false,
+      "note": "把核心概念和对应表述一起记忆，再比较相近选项。",
+      "sourceWarning": ""
+    },
+    {
+      "id": "Q067",
+      "number": 67,
+      "type": "单选题",
+      "stem": "2018年宪法修正案写入宪法的重大思想是( )",
+      "options": [
+        {
+          "key": "A",
+          "text": "习近平新时代中国特色社会主义思想"
+        },
+        {
+          "key": "B",
+          "text": "“三步走”战略"
+        },
+        {
+          "key": "C",
+          "text": "家庭联产承包责任制"
+        },
+        {
+          "key": "D",
+          "text": "“三大改造”理论"
+        }
+      ],
+      "answer": [
+        "A"
+      ],
+      "analysis": "宪法修正案体现党的理论创新成果上升为国家指导思想。",
+      "sourceDifficulty": "0.8-1.0 (易)",
+      "topic": "society",
+      "keyPoint": false,
+      "hard": false,
+      "note": "把时间、会议名称与改革举措配对记忆，注意题目限定的历史阶段。",
+      "sourceWarning": ""
+    },
+    {
+      "id": "Q068",
+      "number": 68,
+      "type": "单选题",
+      "stem": "1987年4月13日，中葡两国政府在北京正式签署《中华人民共和国政府和葡萄牙共和国政府关于澳门问题的联合声明》，确认中国政府于( )年12月20日对澳门恢复行使主权。",
+      "options": [
+        {
+          "key": "A",
+          "text": "1988"
+        },
+        {
+          "key": "B",
+          "text": "1989"
+        },
+        {
+          "key": "C",
+          "text": "1999"
+        },
+        {
+          "key": "D",
+          "text": "1997"
+        }
+      ],
+      "answer": [
+        "C"
+      ],
+      "analysis": "",
+      "sourceDifficulty": "0.8-1.0 (易)",
+      "topic": "world",
+      "keyPoint": true,
+      "hard": false,
+      "note": "1987年签署声明，1999年12月20日澳门回归；签署和回归分开背。",
+      "sourceWarning": ""
+    },
+    {
+      "id": "Q069",
+      "number": 69,
+      "type": "单选题",
+      "stem": "1978年12月18日至22日，中国共产党召开了一次重要会议。本次会议拉开了全国改革开放的序幕，使党掌握了拨乱反正的主动权，有步骤地解决了建国以来的许多历史遗留问题和实际生活中出现的新问题，进行了繁重的建设和改革工作，使国家在经济上和政治上都出现了大好的形势。这次会议是:( )",
+      "options": [
+        {
+          "key": "A",
+          "text": "中共第十一次代表大会"
+        },
+        {
+          "key": "B",
+          "text": "中共十一届一中全会"
+        },
+        {
+          "key": "C",
+          "text": "中共十一届二中全会"
+        },
+        {
+          "key": "D",
+          "text": "中共十一届三中全会"
+        }
+      ],
+      "answer": [
+        "D"
+      ],
+      "analysis": "",
+      "sourceDifficulty": "0.8-1.0 (易)",
+      "topic": "opening",
+      "keyPoint": false,
+      "hard": false,
+      "note": "把时间、会议名称与改革举措配对记忆，注意题目限定的历史阶段。",
+      "sourceWarning": ""
+    },
+    {
+      "id": "Q070",
+      "number": 70,
+      "type": "单选题",
+      "stem": "全面建成小康社会的重要标志之一是历史性地解决了( )",
+      "options": [
+        {
+          "key": "A",
+          "text": "全部相对差距问题"
+        },
+        {
+          "key": "B",
+          "text": "所有发展不平衡问题"
+        },
+        {
+          "key": "C",
+          "text": "绝对贫困问题"
+        },
+        {
+          "key": "D",
+          "text": "一切生态环境问题"
+        }
+      ],
+      "answer": [
+        "C"
+      ],
+      "analysis": "脱贫攻坚全面胜利标志我国历史性解决绝对贫困问题。",
+      "sourceDifficulty": "0.8-1.0 (易)",
+      "topic": "theory",
+      "keyPoint": false,
+      "hard": false,
+      "note": "把核心概念和对应表述一起记忆，再比较相近选项。",
+      "sourceWarning": ""
+    },
+    {
+      "id": "Q071",
+      "number": 71,
+      "type": "单选题",
+      "stem": "我国改革的性质是( )",
+      "options": [
+        {
+          "key": "A",
+          "text": "社会主义制度的自我完善和发展"
+        },
+        {
+          "key": "B",
+          "text": "改变社会主义基本制度"
+        },
+        {
+          "key": "C",
+          "text": "解放生产力、发展生产力"
+        },
+        {
+          "key": "D",
+          "text": "意识形态和上层建筑的阶级斗争"
+        }
+      ],
+      "answer": [
+        "A"
+      ],
+      "analysis": "",
+      "sourceDifficulty": "0.8-1.0 (易)",
+      "topic": "deng",
+      "keyPoint": true,
+      "hard": false,
+      "note": "改革的性质是社会主义制度的自我完善和发展，不能理解为改变社会主义基本制度。",
+      "sourceWarning": ""
+    },
+    {
+      "id": "Q072",
+      "number": 72,
+      "type": "单选题",
+      "stem": "1990年11月26日，新中国成立以来在中国大陆开业的第一家证券交易所——( )正式成立。",
+      "options": [
+        {
+          "key": "A",
+          "text": "上海证券交易所"
+        },
+        {
+          "key": "B",
+          "text": "深圳证券交易所"
+        },
+        {
+          "key": "C",
+          "text": "上海期货交易所"
+        },
+        {
+          "key": "D",
+          "text": "北京证券交易所"
+        }
+      ],
+      "answer": [
+        "A"
+      ],
+      "analysis": "",
+      "sourceDifficulty": "0.8-1.0 (易)",
+      "topic": "economy",
+      "keyPoint": false,
+      "hard": true,
+      "note": "把时间、会议名称与改革举措配对记忆，注意题目限定的历史阶段。",
+      "sourceWarning": "注意区分证券交易所成立日期与开业日期；本题问成立。"
+    },
+    {
+      "id": "Q073",
+      "number": 73,
+      "type": "单选题",
+      "stem": "1982年1月13日，邓小平在中共中央政治局扩大会议上讲话时提出干部队伍( )的“四化”方针。",
+      "options": [
+        {
+          "key": "A",
+          "text": "制度化、革命化、先进化、专业化"
+        },
+        {
+          "key": "B",
+          "text": "革命化、制度化、专业化、年轻化"
+        },
+        {
+          "key": "C",
+          "text": "制度化、知识化、专业化、先进化"
+        },
+        {
+          "key": "D",
+          "text": "革命化、年轻化、知识化、专业化"
+        }
+      ],
+      "answer": [
+        "D"
+      ],
+      "analysis": "",
+      "sourceDifficulty": "0.8-1.0 (易)",
+      "topic": "governance",
+      "keyPoint": false,
+      "hard": false,
+      "note": "把时间、会议名称与改革举措配对记忆，注意题目限定的历史阶段。",
+      "sourceWarning": ""
+    },
+    {
+      "id": "Q074",
+      "number": 74,
+      "type": "单选题",
+      "stem": "中共十三大明确将党在社会主义初级阶段的基本路线概括为( )。",
+      "options": [
+        {
+          "key": "A",
+          "text": "“一个中心，两个基本点”"
+        },
+        {
+          "key": "B",
+          "text": "“四个坚持”"
+        },
+        {
+          "key": "C",
+          "text": "一手抓物质文明，一手抓精神文明"
+        },
+        {
+          "key": "D",
+          "text": "建设中国特色社会主义经济、政治和文化"
+        }
+      ],
+      "answer": [
+        "A"
+      ],
+      "analysis": "",
+      "sourceDifficulty": "0.8-1.0 (易)",
+      "topic": "deng",
+      "keyPoint": true,
+      "hard": false,
+      "note": "党的十三大对应社会主义初级阶段基本路线，一个中心、两个基本点。",
+      "sourceWarning": ""
+    },
+    {
+      "id": "Q075",
+      "number": 75,
+      "type": "单选题",
+      "stem": "中国特色社会主义进入新时代的历史方位是在( )",
+      "options": [
+        {
+          "key": "A",
+          "text": "党的十一届三中全会以前"
+        },
+        {
+          "key": "B",
+          "text": "党的十八大以来"
+        },
+        {
+          "key": "C",
+          "text": "第一个五年计划时期"
+        },
+        {
+          "key": "D",
+          "text": "辛亥革命时期"
+        }
+      ],
+      "answer": [
+        "B"
+      ],
+      "analysis": "党的十八大以来，中国特色社会主义进入新时代。",
+      "sourceDifficulty": "0.8-1.0 (易)",
+      "topic": "newera",
+      "keyPoint": false,
+      "hard": false,
+      "note": "把核心概念和对应表述一起记忆，再比较相近选项。",
+      "sourceWarning": ""
+    },
+    {
+      "id": "Q076",
+      "number": 76,
+      "type": "单选题",
+      "stem": "“五位一体”总体布局不包括( )",
+      "options": [
+        {
+          "key": "A",
+          "text": "军事建设"
+        },
+        {
+          "key": "B",
+          "text": "经济建设"
+        },
+        {
+          "key": "C",
+          "text": "政治建设"
+        },
+        {
+          "key": "D",
+          "text": "生态文明建设"
+        }
+      ],
+      "answer": [
+        "A"
+      ],
+      "analysis": "“五位一体”包括经济、政治、文化、社会、生态文明建设。",
+      "sourceDifficulty": "0.8-1.0 (易)",
+      "topic": "newera",
+      "keyPoint": false,
+      "hard": true,
+      "note": "先圈出否定词，再按来源标准答案判断，避免把错误选项背成事实。",
+      "sourceWarning": ""
+    },
+    {
+      "id": "Q077",
+      "number": 77,
+      "type": "单选题",
+      "stem": "党的十七大指出，必须站在国家安全和发展战略全局的高度，统筹( )，在全面建设小康社会进程中实现富国与强军的统一。",
+      "options": [
+        {
+          "key": "A",
+          "text": "国防和军队建设"
+        },
+        {
+          "key": "B",
+          "text": "经济建设和国防建设"
+        },
+        {
+          "key": "C",
+          "text": "经济建设和军队建设"
+        },
+        {
+          "key": "D",
+          "text": "社会建设和国防建设"
+        }
+      ],
+      "answer": [
+        "B"
+      ],
+      "analysis": "",
+      "sourceDifficulty": "0.8-1.0 (易)",
+      "topic": "theory",
+      "keyPoint": false,
+      "hard": false,
+      "note": "把核心概念和对应表述一起记忆，再比较相近选项。",
+      "sourceWarning": ""
+    },
+    {
+      "id": "Q078",
+      "number": 78,
+      "type": "单选题",
+      "stem": "1990年，中共中央、国务院为进一步对外开放而作出的战略举措是( )。",
+      "options": [
+        {
+          "key": "A",
+          "text": "建立厦门经济特区"
+        },
+        {
+          "key": "B",
+          "text": "建立珠海经济特区"
+        },
+        {
+          "key": "C",
+          "text": "开发、开放海南经济特区"
+        },
+        {
+          "key": "D",
+          "text": "开发、开放上海浦东新区"
+        }
+      ],
+      "answer": [
+        "D"
+      ],
+      "analysis": "",
+      "sourceDifficulty": "0.8-1.0 (易)",
+      "topic": "world",
+      "keyPoint": false,
+      "hard": false,
+      "note": "把时间、会议名称与改革举措配对记忆，注意题目限定的历史阶段。",
+      "sourceWarning": ""
+    },
+    {
+      "id": "Q079",
+      "number": 79,
+      "type": "单选题",
+      "stem": "党政军民学，东西南北中，党是领导一切的。必须增强( ),自觉维护党中央权威和集中统一领导，自觉在思想上政治上行动上同党中央保持高度一致。",
+      "options": [
+        {
+          "key": "A",
+          "text": "政治意识、大局意识、核心意识、看齐意识"
+        },
+        {
+          "key": "B",
+          "text": "政治意识、大局意识、权威意识、看齐意识"
+        },
+        {
+          "key": "C",
+          "text": "政治意识、全局意识、核心意识、看齐意识"
+        },
+        {
+          "key": "D",
+          "text": "政治意识、全局意识、权威意识、看齐意识"
+        }
+      ],
+      "answer": [
+        "A"
+      ],
+      "analysis": "",
+      "sourceDifficulty": "0.8-1.0 (易)",
+      "topic": "governance",
+      "keyPoint": false,
+      "hard": false,
+      "note": "把核心概念和对应表述一起记忆，再比较相近选项。",
+      "sourceWarning": ""
+    },
+    {
+      "id": "Q080",
+      "number": 80,
+      "type": "单选题",
+      "stem": "党的十八届四中全会专题研究的是( )",
+      "options": [
+        {
+          "key": "A",
+          "text": "全面恢复高考"
+        },
+        {
+          "key": "B",
+          "text": "全面设立经济特区"
+        },
+        {
+          "key": "C",
+          "text": "全面停止机构改革"
+        },
+        {
+          "key": "D",
+          "text": "全面推进依法治国"
+        }
+      ],
+      "answer": [
+        "D"
+      ],
+      "analysis": "十八届四中全会通过全面推进依法治国若干重大问题的决定。",
+      "sourceDifficulty": "0.8-1.0 (易)",
+      "topic": "governance",
+      "keyPoint": true,
+      "hard": false,
+      "note": "十八届三中全会讲全面深化改革，十八届四中全会讲全面依法治国。",
+      "sourceWarning": ""
+    },
+    {
+      "id": "Q081",
+      "number": 81,
+      "type": "单选题",
+      "stem": "经济改革的方向是要让( )在资源配置中发挥决定性作用。",
+      "options": [
+        {
+          "key": "A",
+          "text": "科技"
+        },
+        {
+          "key": "B",
+          "text": "创新"
+        },
+        {
+          "key": "C",
+          "text": "政府"
+        },
+        {
+          "key": "D",
+          "text": "市场"
+        }
+      ],
+      "answer": [
+        "D"
+      ],
+      "analysis": "",
+      "sourceDifficulty": "0.8-1.0 (易)",
+      "topic": "economy",
+      "keyPoint": true,
+      "hard": false,
+      "note": "注意“市场在资源配置中发挥决定性作用”的规范表述。",
+      "sourceWarning": ""
+    },
+    {
+      "id": "Q082",
+      "number": 82,
+      "type": "单选题",
+      "stem": "推动社会主义文化繁荣的核心理念是( )。",
+      "options": [
+        {
+          "key": "A",
+          "text": "建设社会主义文化强国"
+        },
+        {
+          "key": "B",
+          "text": "培育和践行社会主义核心价值观"
+        },
+        {
+          "key": "C",
+          "text": "实现中华民族伟大复兴中国梦"
+        },
+        {
+          "key": "D",
+          "text": "提高国家文化软实力"
+        }
+      ],
+      "answer": [
+        "B"
+      ],
+      "analysis": "",
+      "sourceDifficulty": "0.8-1.0 (易)",
+      "topic": "society",
+      "keyPoint": true,
+      "hard": false,
+      "note": "把核心概念和对应表述一起记忆，再比较相近选项。",
+      "sourceWarning": ""
+    },
+    {
+      "id": "Q083",
+      "number": 83,
+      "type": "单选题",
+      "stem": "作为党的思想路线“实事求是”中的“是”是指( )。",
+      "options": [
+        {
+          "key": "A",
+          "text": "客观存在着的一切事物"
+        },
+        {
+          "key": "B",
+          "text": "主观对客观的能动反映"
+        },
+        {
+          "key": "C",
+          "text": "客观事物的内部联系,即规律性"
+        },
+        {
+          "key": "D",
+          "text": "客观事物的运动、变化和发展,即辩证法"
+        }
+      ],
+      "answer": [
+        "C"
+      ],
+      "analysis": "",
+      "sourceDifficulty": "0.8-1.0 (易)",
+      "topic": "deng",
+      "keyPoint": false,
+      "hard": false,
+      "note": "把核心概念和对应表述一起记忆，再比较相近选项。",
+      "sourceWarning": ""
+    },
+    {
+      "id": "Q084",
+      "number": 84,
+      "type": "单选题",
+      "stem": "党的十八届三中全会审议通过的决定主题是( )",
+      "options": [
+        {
+          "key": "A",
+          "text": "全面从严治党纪律处分"
+        },
+        {
+          "key": "B",
+          "text": "全面停止市场改革"
+        },
+        {
+          "key": "C",
+          "text": "全面深化改革"
+        },
+        {
+          "key": "D",
+          "text": "全面取消对外开放"
+        }
+      ],
+      "answer": [
+        "C"
+      ],
+      "analysis": "十八届三中全会对全面深化改革作出总部署、总动员。",
+      "sourceDifficulty": "0.8-1.0 (易)",
+      "topic": "newera",
+      "keyPoint": false,
+      "hard": false,
+      "note": "把核心概念和对应表述一起记忆，再比较相近选项。",
+      "sourceWarning": ""
+    },
+    {
+      "id": "Q085",
+      "number": 85,
+      "type": "单选题",
+      "stem": "无产阶级政党的根本组织原则与指导党内生活的基本准则是( )。",
+      "options": [
+        {
+          "key": "A",
+          "text": "群众路线"
+        },
+        {
+          "key": "B",
+          "text": "民主集中制"
+        },
+        {
+          "key": "C",
+          "text": "集体领导制度"
+        },
+        {
+          "key": "D",
+          "text": "理论学习"
+        }
+      ],
+      "answer": [
+        "B"
+      ],
+      "analysis": "",
+      "sourceDifficulty": "0.8-1.0 (易)",
+      "topic": "society",
+      "keyPoint": false,
+      "hard": true,
+      "note": "把核心概念和对应表述一起记忆，再比较相近选项。",
+      "sourceWarning": ""
+    },
+    {
+      "id": "Q086",
+      "number": 86,
+      "type": "单选题",
+      "stem": "( )是邓小平理论形成的历史根据。",
+      "options": [
+        {
+          "key": "A",
+          "text": "改革与开放"
+        },
+        {
+          "key": "B",
+          "text": "和平与发展"
+        },
+        {
+          "key": "C",
+          "text": "新民主主义革命的经验教训"
+        },
+        {
+          "key": "D",
+          "text": "社会主义建设的经验教训"
+        }
+      ],
+      "answer": [
+        "D"
+      ],
+      "analysis": "",
+      "sourceDifficulty": "0.8-1.0 (易)",
+      "topic": "deng",
+      "keyPoint": false,
+      "hard": false,
+      "note": "把核心概念和对应表述一起记忆，再比较相近选项。",
+      "sourceWarning": ""
+    },
+    {
+      "id": "Q087",
+      "number": 87,
+      "type": "单选题",
+      "stem": "澳门回归祖国的时间是( )",
+      "options": [
+        {
+          "key": "A",
+          "text": "1997年7月1日"
+        },
+        {
+          "key": "B",
+          "text": "2000年1月1日"
+        },
+        {
+          "key": "C",
+          "text": "1999年12月20日"
+        },
+        {
+          "key": "D",
+          "text": "2019年10月1日"
+        }
+      ],
+      "answer": [
+        "C"
+      ],
+      "analysis": "澳门回归标志祖国统一大业迈出重要一步。",
+      "sourceDifficulty": "0.8-1.0 (易)",
+      "topic": "world",
+      "keyPoint": true,
+      "hard": false,
+      "note": "澳门回归记1999年12月20日，与香港回归日期作成对记忆。",
+      "sourceWarning": ""
+    },
+    {
+      "id": "Q088",
+      "number": 88,
+      "type": "单选题",
+      "stem": "中国特色社会主义理论的创立者是( )",
+      "options": [
+        {
+          "key": "A",
+          "text": "毛泽东"
+        },
+        {
+          "key": "B",
+          "text": "邓小平"
+        },
+        {
+          "key": "C",
+          "text": "江泽民"
+        },
+        {
+          "key": "D",
+          "text": "习近平"
+        }
+      ],
+      "answer": [
+        "B"
+      ],
+      "analysis": "",
+      "sourceDifficulty": "0.8-1.0 (易)",
+      "topic": "deng",
+      "keyPoint": false,
+      "hard": false,
+      "note": "把核心概念和对应表述一起记忆，再比较相近选项。",
+      "sourceWarning": ""
+    },
+    {
+      "id": "Q089",
+      "number": 89,
+      "type": "单选题",
+      "stem": "党的十九大报告指出,建设( )经济体系是跨越关口的迫切要求和我国发展的战略目标。",
+      "options": [
+        {
+          "key": "A",
+          "text": "现代化"
+        },
+        {
+          "key": "B",
+          "text": "信息化"
+        },
+        {
+          "key": "C",
+          "text": "工业化"
+        },
+        {
+          "key": "D",
+          "text": "智能化"
+        }
+      ],
+      "answer": [
+        "A"
+      ],
+      "analysis": "",
+      "sourceDifficulty": "0.8-1.0 (易)",
+      "topic": "newera",
+      "keyPoint": false,
+      "hard": false,
+      "note": "把核心概念和对应表述一起记忆，再比较相近选项。",
+      "sourceWarning": ""
+    },
+    {
+      "id": "Q090",
+      "number": 90,
+      "type": "单选题",
+      "stem": "40多年前开启的改革开放，是我们党的以此伟大觉醒，孕育了我们党从理论到实践的伟大创造。站在新的历史起点上，新时代中国共产党人引领的全面深化改革，进一步将这场伟大觉醒引向更高境界。全民深化改革的出发点和落脚点是( )",
+      "options": [
+        {
+          "key": "A",
+          "text": "促进社会公平正义、增进人民福祉"
+        },
+        {
+          "key": "B",
+          "text": "为人民谋幸福、为民族谋复兴"
+        },
+        {
+          "key": "C",
+          "text": "实现国家富强、人民幸福"
+        },
+        {
+          "key": "D",
+          "text": "释放和发展社会生产力、解放和增强社会活力"
+        }
+      ],
+      "answer": [
+        "A"
+      ],
+      "analysis": "",
+      "sourceDifficulty": "0.8-1.0 (易)",
+      "topic": "newera",
+      "keyPoint": false,
+      "hard": true,
+      "note": "把核心概念和对应表述一起记忆，再比较相近选项。",
+      "sourceWarning": "原题含“以此”“全民深化改革”等疑似录入错误，此处保留原文。"
+    },
+    {
+      "id": "Q091",
+      "number": 91,
+      "type": "单选题",
+      "stem": "新发展理念中引领发展的第一动力是( )",
+      "options": [
+        {
+          "key": "A",
+          "text": "协调"
+        },
+        {
+          "key": "B",
+          "text": "创新"
+        },
+        {
+          "key": "C",
+          "text": "绿色"
+        },
+        {
+          "key": "D",
+          "text": "共享"
+        }
+      ],
+      "answer": [
+        "B"
+      ],
+      "analysis": "创新发展注重解决发展动力问题。",
+      "sourceDifficulty": "0.8-1.0 (易)",
+      "topic": "newera",
+      "keyPoint": true,
+      "hard": false,
+      "note": "把核心概念和对应表述一起记忆，再比较相近选项。",
+      "sourceWarning": ""
+    },
+    {
+      "id": "Q092",
+      "number": 92,
+      "type": "单选题",
+      "stem": "( )是改革开放以来党的全部理论和实践的主题。",
+      "options": [
+        {
+          "key": "A",
+          "text": "以人民为中心"
+        },
+        {
+          "key": "B",
+          "text": "实现共同富裕"
+        },
+        {
+          "key": "C",
+          "text": "中国特色社会主义"
+        },
+        {
+          "key": "D",
+          "text": "实事求是"
+        }
+      ],
+      "answer": [
+        "C"
+      ],
+      "analysis": "",
+      "sourceDifficulty": "0.8-1.0 (易)",
+      "topic": "opening",
+      "keyPoint": false,
+      "hard": false,
+      "note": "把核心概念和对应表述一起记忆，再比较相近选项。",
+      "sourceWarning": ""
+    },
+    {
+      "id": "Q093",
+      "number": 93,
+      "type": "单选题",
+      "stem": "20世纪80年代兴起的乡镇企业主要推动了( )",
+      "options": [
+        {
+          "key": "A",
+          "text": "农村工业化和农民增收"
+        },
+        {
+          "key": "B",
+          "text": "土地兼并制度恢复"
+        },
+        {
+          "key": "C",
+          "text": "计划票证全面加强"
+        },
+        {
+          "key": "D",
+          "text": "农业税大幅提高"
+        }
+      ],
+      "answer": [
+        "A"
+      ],
+      "analysis": "乡镇企业成为农村经济和城镇化发展的重要力量。",
+      "sourceDifficulty": "0.8-1.0 (易)",
+      "topic": "economy",
+      "keyPoint": false,
+      "hard": false,
+      "note": "把核心概念和对应表述一起记忆，再比较相近选项。",
+      "sourceWarning": ""
+    },
+    {
+      "id": "Q094",
+      "number": 94,
+      "type": "单选题",
+      "stem": "1984年10月20日，中共十二届三中全会通过《关于经济体制改革的决定》，规定以( )为重点的经济体制改革的任务、性质和各项方针政策;提出社会主义经济是公有制基础上的有计划的商品经济。",
+      "options": [
+        {
+          "key": "A",
+          "text": "公社"
+        },
+        {
+          "key": "B",
+          "text": "城镇"
+        },
+        {
+          "key": "C",
+          "text": "乡村"
+        },
+        {
+          "key": "D",
+          "text": "城市"
+        }
+      ],
+      "answer": [
+        "D"
+      ],
+      "analysis": "",
+      "sourceDifficulty": "0.8-1.0 (易)",
+      "topic": "economy",
+      "keyPoint": true,
+      "hard": false,
+      "note": "1984年十二届三中全会：城市改革重点，有计划的商品经济。",
+      "sourceWarning": ""
+    },
+    {
+      "id": "Q095",
+      "number": 95,
+      "type": "单选题",
+      "stem": "全面深化改革的总目标是( )",
+      "options": [
+        {
+          "key": "A",
+          "text": "坚定道路自信、理论自信、制度自信、文化自信"
+        },
+        {
+          "key": "B",
+          "text": "完善和发展中国特色社会主义制度、推进国家治理体系和治理能力现代化"
+        },
+        {
+          "key": "C",
+          "text": "建设中国特色社会主义法治体系、建设社会主义法治国家"
+        },
+        {
+          "key": "D",
+          "text": "坚持和发展中国特色社会主义"
+        }
+      ],
+      "answer": [
+        "B"
+      ],
+      "analysis": "",
+      "sourceDifficulty": "0.8-1.0 (易)",
+      "topic": "newera",
+      "keyPoint": true,
+      "hard": true,
+      "note": "改革总目标包含制度完善发展与治理体系、治理能力现代化两个层面。",
+      "sourceWarning": ""
+    },
+    {
+      "id": "Q096",
+      "number": 96,
+      "type": "单选题",
+      "stem": "20世纪80年代中期城市经济体制改革的中心环节是( )",
+      "options": [
+        {
+          "key": "A",
+          "text": "恢复人民公社"
+        },
+        {
+          "key": "B",
+          "text": "禁止个体经济"
+        },
+        {
+          "key": "C",
+          "text": "增强企业活力"
+        },
+        {
+          "key": "D",
+          "text": "取消市场调节"
+        }
+      ],
+      "answer": [
+        "C"
+      ],
+      "analysis": "城市改革围绕政企分开、扩大企业自主权等展开。",
+      "sourceDifficulty": "0.8-1.0 (易)",
+      "topic": "economy",
+      "keyPoint": false,
+      "hard": true,
+      "note": "把核心概念和对应表述一起记忆，再比较相近选项。",
+      "sourceWarning": ""
+    },
+    {
+      "id": "Q097",
+      "number": 97,
+      "type": "单选题",
+      "stem": "邓小平在领导改革开放和现代化建设这一新的革命过程中，不断提出和反复思考的首要的基本的理论问题是( )",
+      "options": [
+        {
+          "key": "A",
+          "text": "实现什么样的发展、怎样发展"
+        },
+        {
+          "key": "B",
+          "text": "什么是社会主义、怎样建设社会主义"
+        },
+        {
+          "key": "C",
+          "text": "建设什么样的党、怎样建设党"
+        },
+        {
+          "key": "D",
+          "text": "如何解放生产力、实现共同富裕"
+        }
+      ],
+      "answer": [
+        "B"
+      ],
+      "analysis": "",
+      "sourceDifficulty": "0.8-1.0 (易)",
+      "topic": "deng",
+      "keyPoint": true,
+      "hard": false,
+      "note": "首要的基本理论问题记“什么是社会主义、怎样建设社会主义”。",
+      "sourceWarning": ""
+    },
+    {
+      "id": "Q098",
+      "number": 98,
+      "type": "单选题",
+      "stem": "“中国梦的本质是国家富强、民族振兴、人民幸福”是谁提出的?( )",
+      "options": [
+        {
+          "key": "A",
+          "text": "胡锦涛"
+        },
+        {
+          "key": "B",
+          "text": "温家宝"
+        },
+        {
+          "key": "C",
+          "text": "习近平"
+        },
+        {
+          "key": "D",
+          "text": "李克强"
+        }
+      ],
+      "answer": [
+        "C"
+      ],
+      "analysis": "",
+      "sourceDifficulty": "0.8-1.0 (易)",
+      "topic": "newera",
+      "keyPoint": true,
+      "hard": false,
+      "note": "把核心概念和对应表述一起记忆，再比较相近选项。",
+      "sourceWarning": ""
+    },
+    {
+      "id": "Q099",
+      "number": 99,
+      "type": "单选题",
+      "stem": "歌曲《春天的故事》中有一句歌词唱到:“1979年，那是一个春天，有一位老人在中国的南海边画了一个圈，神话般的崛起座座城市，奇迹般的聚起座座金山”其中，“画了一个圈”是指( )。",
+      "options": [
+        {
+          "key": "A",
+          "text": "在闽粤沿海设立经济特区"
+        },
+        {
+          "key": "B",
+          "text": "设立海南经济特区"
+        },
+        {
+          "key": "C",
+          "text": "建立长江三角洲经济特区"
+        },
+        {
+          "key": "D",
+          "text": "喀什经济特区"
+        }
+      ],
+      "answer": [
+        "A"
+      ],
+      "analysis": "",
+      "sourceDifficulty": "0.8-1.0 (易)",
+      "topic": "world",
+      "keyPoint": false,
+      "hard": true,
+      "note": "把时间、会议名称与改革举措配对记忆，注意题目限定的历史阶段。",
+      "sourceWarning": "歌曲中的1979年是叙事时间，勿直接当作经济特区立法设立的年份。"
+    },
+    {
+      "id": "Q100",
+      "number": 100,
+      "type": "单选题",
+      "stem": "社会主义的根本任务是( )",
+      "options": [
+        {
+          "key": "A",
+          "text": "满足人民日益增长的物质文化需要"
+        },
+        {
+          "key": "B",
+          "text": "发展生产力"
+        },
+        {
+          "key": "C",
+          "text": "实现共产主义"
+        },
+        {
+          "key": "D",
+          "text": "实现共同富裕"
+        }
+      ],
+      "answer": [
+        "B"
+      ],
+      "analysis": "",
+      "sourceDifficulty": "0.8-1.0 (易)",
+      "topic": "deng",
+      "keyPoint": true,
+      "hard": true,
+      "note": "社会主义根本任务与根本原则的问法不同，先判断题目在问什么。",
+      "sourceWarning": ""
+    },
+    {
+      "id": "Q101",
+      "number": 101,
+      "type": "单选题",
+      "stem": "《改革开放简史》被明确为全社会开展哪类宣传教育的重要用书?( )",
+      "options": [
+        {
+          "key": "A",
+          "text": "“四史”宣传教育"
+        },
+        {
+          "key": "B",
+          "text": "国防教育"
+        },
+        {
+          "key": "C",
+          "text": "职业技能教育"
+        },
+        {
+          "key": "D",
+          "text": "语言文字教育"
+        }
+      ],
+      "answer": [
+        "A"
+      ],
+      "analysis": "《改革开放简史》是全党党史学习教育重要参考材料，也是“四史”宣传教育重要用书。",
+      "sourceDifficulty": "0.8-1.0 (易)",
+      "topic": "opening",
+      "keyPoint": false,
+      "hard": false,
+      "note": "把核心概念和对应表述一起记忆，再比较相近选项。",
+      "sourceWarning": ""
+    },
+    {
+      "id": "Q102",
+      "number": 102,
+      "type": "单选题",
+      "stem": "建设中国特色社会主义的总依据是( )",
+      "options": [
+        {
+          "key": "A",
+          "text": "社会主义本质理论"
+        },
+        {
+          "key": "B",
+          "text": "社会主义初级阶段理论"
+        },
+        {
+          "key": "C",
+          "text": "社会主义改革开放理论"
+        },
+        {
+          "key": "D",
+          "text": "社会主义根本任务理论"
+        }
+      ],
+      "answer": [
+        "B"
+      ],
+      "analysis": "",
+      "sourceDifficulty": "0.8-1.0 (易)",
+      "topic": "deng",
+      "keyPoint": true,
+      "hard": true,
+      "note": "把核心概念和对应表述一起记忆，再比较相近选项。",
+      "sourceWarning": ""
+    },
+    {
+      "id": "Q103",
+      "number": 103,
+      "type": "单选题",
+      "stem": "党的十一届三中全会的内容不包括:( )",
+      "options": [
+        {
+          "key": "A",
+          "text": "抛弃了“以阶级斗争为纲”的错误指导方针"
+        },
+        {
+          "key": "B",
+          "text": "提出“两个凡是”"
+        },
+        {
+          "key": "C",
+          "text": "完成了拨乱反正"
+        },
+        {
+          "key": "D",
+          "text": "提出了改革开放"
+        }
+      ],
+      "answer": [
+        "B"
+      ],
+      "analysis": "",
+      "sourceDifficulty": "0.8-1.0 (易)",
+      "topic": "opening",
+      "keyPoint": true,
+      "hard": true,
+      "note": "先圈出否定词，再按来源标准答案判断，避免把错误选项背成事实。",
+      "sourceWarning": ""
+    },
+    {
+      "id": "Q104",
+      "number": 104,
+      "type": "单选题",
+      "stem": "全面推进依法治国的总目标是( )。",
+      "options": [
+        {
+          "key": "A",
+          "text": "建设中国特色社会主义法律体系、建设社会主义法制国家"
+        },
+        {
+          "key": "B",
+          "text": "建设中国特色社会主义法制体系、建设社会主义法制国家"
+        },
+        {
+          "key": "C",
+          "text": "建设中国特色社会主义法治体系、建设社会主义法治国家"
+        },
+        {
+          "key": "D",
+          "text": "建设中国特色社会主义法律体系、建设社会主义法治国家"
+        }
+      ],
+      "answer": [
+        "C"
+      ],
+      "analysis": "",
+      "sourceDifficulty": "0.8-1.0 (易)",
+      "topic": "governance",
+      "keyPoint": true,
+      "hard": true,
+      "note": "区分“法治”与“法制”“法律”：本题的规范表述是法治体系、法治国家。",
+      "sourceWarning": ""
+    },
+    {
+      "id": "Q105",
+      "number": 105,
+      "type": "单选题",
+      "stem": "改革开放初期，确立了公有制为主体的市场经济，多种所有制公共发展，按劳分配为主体，多种分配制度并存，社会市场经济制度等社会主义基本经济制度,这一基本经济制度中，坚持公有制的主体地位是因为( )",
+      "options": [
+        {
+          "key": "A",
+          "text": "公有制是社会主义市场经济的重要组成部分"
+        },
+        {
+          "key": "B",
+          "text": "公有制是我国经济社会发展的重要基础"
+        },
+        {
+          "key": "C",
+          "text": "生产资料所有制决定社会的基本性质和发展方向"
+        },
+        {
+          "key": "D",
+          "text": "由生产资料所有制决定的分配方式能使一切社会成员实现全面发展"
+        }
+      ],
+      "answer": [
+        "C"
+      ],
+      "analysis": "",
+      "sourceDifficulty": "0.8-1.0 (易)",
+      "topic": "economy",
+      "keyPoint": false,
+      "hard": true,
+      "note": "把核心概念和对应表述一起记忆，再比较相近选项。",
+      "sourceWarning": "原题含“公共发展”“社会市场经济”等疑似录入错误，此处保留原文；不据此背诵基本经济制度的规范表述。"
+    }
+  ],
+  "topics": [
+    {
+      "id": "opening",
+      "name": "改革开放的开启与思想解放",
+      "description": "1978年、真理标准讨论、十一届三中全会。"
+    },
+    {
+      "id": "deng",
+      "name": "邓小平理论与基本路线",
+      "description": "南方谈话、社会主义本质、一个中心两个基本点。"
+    },
+    {
+      "id": "economy",
+      "name": "经济体制与农村改革",
+      "description": "家庭联产承包、城市改革、市场经济和分配制度。"
+    },
+    {
+      "id": "world",
+      "name": "对外开放与港澳回归",
+      "description": "经济特区、浦东开放、加入WTO与一国两制。"
+    },
+    {
+      "id": "theory",
+      "name": "理论发展与现代化目标",
+      "description": "三个代表、科学发展、小康社会和现代化。"
+    },
+    {
+      "id": "newera",
+      "name": "新时代改革与发展理念",
+      "description": "全面深化改革、发展理念、供给侧改革和脱贫攻坚。"
+    },
+    {
+      "id": "governance",
+      "name": "党的建设与国家治理",
+      "description": "制度改革、民主集中制、依法治国和作风建设。"
+    },
+    {
+      "id": "society",
+      "name": "文化社会与综合成就",
+      "description": "文化、民生、生态、国防与科技成就。"
+    }
+  ],
+  "timeline": [
+    {
+      "year": "1978",
+      "title": "思想解放与改革开放的开启",
+      "summary": "5月11日，《光明日报》刊登《实践是检验真理的唯一标准》。12月18日至22日召开十一届三中全会，重新确立实事求是的思想路线，把党和国家工作重点转到社会主义现代化建设上来。",
+      "memory": "5月先解放思想，12月开启转折。",
+      "ids": [
+        "Q021",
+        "Q037",
+        "Q042",
+        "Q046",
+        "Q069",
+        "Q103"
+      ],
+      "sourceNumbers": [
+        21,
+        37,
+        42,
+        46,
+        69,
+        103
+      ]
+    },
+    {
+      "year": "1978年前后",
+      "title": "农村改革先行探索",
+      "summary": "安徽凤阳小岗村“大包干”是农村改革的重要典型。复习时把农村改革的实践探索，与随后农村经济体制的变化连起来。",
+      "memory": "先农村探索，再带动改革展开。",
+      "ids": [
+        "Q043",
+        "Q093"
+      ],
+      "sourceNumbers": [
+        43,
+        93
+      ]
+    },
+    {
+      "year": "1979",
+      "title": "国民经济调整与开放探索",
+      "summary": "中共中央工作会议决定实行“调整、改革、整顿、提高”的方针。经济特区探索逐步展开，歌曲《春天的故事》以1979年作叙事起点。",
+      "memory": "八字方针；歌曲时间和正式设立时间分开记。",
+      "ids": [
+        "Q050",
+        "Q099"
+      ],
+      "sourceNumbers": [
+        50,
+        99
+      ]
+    },
+    {
+      "year": "1980",
+      "title": "制度改革与国际经济联系",
+      "summary": "4月17日，中国恢复在国际货币基金组织的合法席位。8月18日，邓小平作《党和国家领导制度的改革》讲话，强调制度问题的根本性、全局性、稳定性、长期性。",
+      "memory": "国际席位与领导制度改革，两条线分别记。",
+      "ids": [
+        "Q016",
+        "Q028"
+      ],
+      "sourceNumbers": [
+        16,
+        28
+      ]
+    },
+    {
+      "year": "1982",
+      "title": "干部队伍“四化”",
+      "summary": "邓小平提出干部队伍革命化、年轻化、知识化、专业化的“四化”方针。",
+      "memory": "四化是干部队伍建设的要求。",
+      "ids": [
+        "Q073"
+      ],
+      "sourceNumbers": [
+        73
+      ]
+    },
+    {
+      "year": "1983",
+      "title": "政社分开与乡政府建设",
+      "summary": "中共中央、国务院发出《关于实行政社分开建立乡政府的通知》，此后乡、镇政府与各种合作经济形式的建设展开，人民公社体制逐步退出。",
+      "memory": "政社分开，乡政府与合作经济各归其位。",
+      "ids": [
+        "Q022"
+      ],
+      "sourceNumbers": [
+        22
+      ]
+    },
+    {
+      "year": "1984",
+      "title": "经济体制改革与一国两制",
+      "summary": "十二届三中全会通过《关于经济体制改革的决定》，改革重点转向城市，提出公有制基础上的有计划的商品经济。同年“一国两制”构想得到全国人大认可。",
+      "memory": "城市改革与有计划商品经济配对记。",
+      "ids": [
+        "Q020",
+        "Q057",
+        "Q094",
+        "Q096"
+      ],
+      "sourceNumbers": [
+        20,
+        57,
+        94,
+        96
+      ]
+    },
+    {
+      "year": "1987",
+      "title": "社会主义初级阶段基本路线",
+      "summary": "党的十三大系统阐述社会主义初级阶段理论，明确基本路线：“一个中心、两个基本点”。同年中葡签署关于澳门问题的联合声明，确认1999年12月20日恢复行使主权。",
+      "memory": "十三大记基本路线；声明签署和澳门回归不是同一年。",
+      "ids": [
+        "Q019",
+        "Q024",
+        "Q068",
+        "Q074"
+      ],
+      "sourceNumbers": [
+        19,
+        24,
+        68,
+        74
+      ]
+    },
+    {
+      "year": "1988",
+      "title": "海南经济特区与开放推进",
+      "summary": "海南经济特区的设立是这一阶段的重要开放举措。把特区扩展放在对外开放逐步深入的脉络中理解。",
+      "memory": "海南与1988年配对。",
+      "ids": [
+        "Q047",
+        "Q056"
+      ],
+      "sourceNumbers": [
+        47,
+        56
+      ]
+    },
+    {
+      "year": "1990",
+      "title": "浦东开放与资本市场发展",
+      "summary": "浦东开发开放成为进一步对外开放的战略举措。同年上海证券交易所成立；题干中的成立日期与实际开业日期需加以区分。",
+      "memory": "浦东记开放，交易所记成立与开业之别。",
+      "ids": [
+        "Q072",
+        "Q078"
+      ],
+      "sourceNumbers": [
+        72,
+        78
+      ]
+    },
+    {
+      "year": "1992",
+      "title": "南方谈话与市场经济方向",
+      "summary": "邓小平南方谈话进一步回答“什么是社会主义、怎样建设社会主义”等问题，阐明“三个有利于”标准，推动邓小平理论走向成熟。党的十四大明确建立社会主义市场经济体制的改革目标。",
+      "memory": "南方谈话推动思想突破，十四大明确改革目标。",
+      "ids": [
+        "Q001",
+        "Q006",
+        "Q015",
+        "Q018",
+        "Q097"
+      ],
+      "sourceNumbers": [
+        1,
+        6,
+        15,
+        18,
+        97
+      ]
+    },
+    {
+      "year": "1993",
+      "title": "社会主义市场经济体制具体化",
+      "summary": "党的十四届三中全会通过关于建立社会主义市场经济体制若干问题的决定，把改革目标进一步落实为制度安排。",
+      "memory": "1992定目标，1993作部署。",
+      "ids": [
+        "Q029"
+      ],
+      "sourceNumbers": [
+        29
+      ]
+    },
+    {
+      "year": "1994",
+      "title": "党的建设新的伟大工程",
+      "summary": "党的十四届四中全会通过关于加强党的建设几个重大问题的决定，把党的建设提到新的伟大工程高度。",
+      "memory": "十四届四中全会与党的建设配对。",
+      "ids": [
+        "Q058"
+      ],
+      "sourceNumbers": [
+        58
+      ]
+    },
+    {
+      "year": "1997",
+      "title": "香港回归与邓小平理论地位",
+      "summary": "7月1日香港回归祖国，体现“一国两制”的成功实践。党的十五大确立邓小平理论为党的指导思想并写入党章。",
+      "memory": "香港回归记7月1日，理论入党章记十五大。",
+      "ids": [
+        "Q023",
+        "Q044",
+        "Q055"
+      ],
+      "sourceNumbers": [
+        23,
+        44,
+        55
+      ]
+    },
+    {
+      "year": "1999",
+      "title": "澳门回归",
+      "summary": "12月20日，中国恢复对澳门行使主权。与香港1997年7月1日回归作成对记忆。",
+      "memory": "香港97·7·1，澳门99·12·20。",
+      "ids": [
+        "Q068",
+        "Q087"
+      ],
+      "sourceNumbers": [
+        68,
+        87
+      ]
+    },
+    {
+      "year": "2000—2001",
+      "title": "区域开发与加入世界贸易组织",
+      "summary": "2000年西部大开发进入实施阶段。2001年12月11日，中国正式加入世界贸易组织，成为第143个成员，推动开放走向更深层次。",
+      "memory": "西部开发记2000，加入WTO记2001·12·11。",
+      "ids": [
+        "Q002",
+        "Q032",
+        "Q034",
+        "Q039",
+        "Q045"
+      ],
+      "sourceNumbers": [
+        2,
+        32,
+        34,
+        39,
+        45
+      ]
+    },
+    {
+      "year": "2002",
+      "title": "十六大与全面建设小康社会",
+      "summary": "党的十六大提出全面建设小康社会的奋斗目标，强调发展是执政兴国的第一要务，将“三个代表”重要思想确立为党的指导思想。",
+      "memory": "建设小康与建成小康分阶段区分。",
+      "ids": [
+        "Q012",
+        "Q026",
+        "Q059"
+      ],
+      "sourceNumbers": [
+        12,
+        26,
+        59
+      ]
+    },
+    {
+      "year": "2006—2008",
+      "title": "惠农政策与科技成就",
+      "summary": "2006年全国范围取消农业税。2007年党的十七大第一次明确提出“中国特色社会主义理论体系”科学命题。2008年神舟七号载人航天飞行实现空间出舱技术突破。",
+      "memory": "农业税、理论体系、出舱技术，各按年份定位。",
+      "ids": [
+        "Q017",
+        "Q052",
+        "Q060",
+        "Q077"
+      ],
+      "sourceNumbers": [
+        17,
+        52,
+        60,
+        77
+      ]
+    },
+    {
+      "year": "2013",
+      "title": "全面深化改革与开放新布局",
+      "summary": "十八届三中全会研究全面深化改革；总目标是完善和发展中国特色社会主义制度，推进国家治理体系和治理能力现代化。同年提出共建“一带一路”倡议，设立中国（上海）自由贸易试验区。",
+      "memory": "十八届三中全会记改革，开放新布局记2013。",
+      "ids": [
+        "Q004",
+        "Q007",
+        "Q051",
+        "Q084",
+        "Q090",
+        "Q095"
+      ],
+      "sourceNumbers": [
+        4,
+        7,
+        51,
+        84,
+        90,
+        95
+      ]
+    },
+    {
+      "year": "2014",
+      "title": "全面依法治国",
+      "summary": "十八届四中全会专题研究全面依法治国。复习中把三中全会的改革总目标与四中全会的依法治国总目标分开。",
+      "memory": "三中改革，四中法治。",
+      "ids": [
+        "Q080",
+        "Q104"
+      ],
+      "sourceNumbers": [
+        80,
+        104
+      ]
+    },
+    {
+      "year": "2017—2018",
+      "title": "新时代与指导思想",
+      "summary": "党的十九大作出中国特色社会主义进入新时代的重大政治论断。2018年宪法修正案写入习近平新时代中国特色社会主义思想。",
+      "memory": "十九大定历史方位，2018年记入宪。",
+      "ids": [
+        "Q062",
+        "Q067",
+        "Q075",
+        "Q089"
+      ],
+      "sourceNumbers": [
+        62,
+        67,
+        75,
+        89
+      ]
+    },
+    {
+      "year": "2021",
+      "title": "全面建成小康社会",
+      "summary": "7月1日，党中央庄严宣告全面建成小康社会。结合脱贫攻坚复习，区分“全面建设”与“全面建成”的历史阶段。",
+      "memory": "2002提出全面建设，2021宣告全面建成。",
+      "ids": [
+        "Q035",
+        "Q040",
+        "Q070"
+      ],
+      "sourceNumbers": [
+        35,
+        40,
+        70
+      ]
+    }
+  ],
+  "people": [
+    {
+      "name": "邓小平",
+      "title": "改革开放与社会主义现代化建设的总设计师",
+      "summary": "从思想路线、理论探索、经济改革、国家统一四个方面集中复习，最后串到邓小平理论的历史地位。",
+      "items": [
+        {
+          "title": "思想路线",
+          "summary": "解放思想、实事求是是邓小平理论活的灵魂和精髓。将其放在1978年思想解放和改革开放开启的背景中理解。",
+          "ids": [
+            "Q018",
+            "Q021",
+            "Q083"
+          ],
+          "sourceNumbers": [
+            18,
+            21,
+            83
+          ]
+        },
+        {
+          "title": "基本理论问题",
+          "summary": "围绕“什么是社会主义、怎样建设社会主义”展开理论探索；南方谈话进一步回答这一问题，推动理论走向成熟。",
+          "ids": [
+            "Q001",
+            "Q006",
+            "Q015",
+            "Q086",
+            "Q097"
+          ],
+          "sourceNumbers": [
+            1,
+            6,
+            15,
+            86,
+            97
+          ]
+        },
+        {
+          "title": "基本路线",
+          "summary": "社会主义初级阶段基本路线的核心是“一个中心、两个基本点”：以经济建设为中心，坚持四项基本原则、坚持改革开放。",
+          "ids": [
+            "Q019",
+            "Q024",
+            "Q074",
+            "Q102"
+          ],
+          "sourceNumbers": [
+            19,
+            24,
+            74,
+            102
+          ]
+        },
+        {
+          "title": "经济改革与共同富裕",
+          "summary": "把发展生产力、改革开放、公有制主体地位与共同富裕联系起来理解。区别根本任务、根本原则、实现手段等提问角度。",
+          "ids": [
+            "Q009",
+            "Q033",
+            "Q063",
+            "Q065",
+            "Q066",
+            "Q071",
+            "Q100"
+          ],
+          "sourceNumbers": [
+            9,
+            33,
+            63,
+            65,
+            66,
+            71,
+            100
+          ]
+        },
+        {
+          "title": "制度与干部建设",
+          "summary": "1980年讲话关注党和国家领导制度改革；1982年提出干部队伍“四化”方针。",
+          "ids": [
+            "Q016",
+            "Q073"
+          ],
+          "sourceNumbers": [
+            16,
+            73
+          ]
+        },
+        {
+          "title": "一国两制",
+          "summary": "把“一国两制”构想与香港、澳门回归的实践对应记忆；不要混淆构想、联合声明和恢复行使主权三个层次。",
+          "ids": [
+            "Q020",
+            "Q023",
+            "Q044",
+            "Q068",
+            "Q087"
+          ],
+          "sourceNumbers": [
+            20,
+            23,
+            44,
+            68,
+            87
+          ]
+        },
+        {
+          "title": "理论地位",
+          "summary": "党的十五大于1997年确立邓小平理论为党的指导思想并写入党章。",
+          "ids": [
+            "Q055",
+            "Q088"
+          ],
+          "sourceNumbers": [
+            55,
+            88
+          ]
+        }
+      ]
+    },
+    {
+      "name": "江泽民",
+      "title": "三个代表重要思想与发展主题",
+      "summary": "已获题目主要涉及发展是执政兴国的第一要务，以及十六大确立“三个代表”重要思想的指导地位。",
+      "items": [
+        {
+          "title": "发展与理论地位",
+          "summary": "将发展主题、十六大、全面建设小康社会和“三个代表”重要思想放在一条复习线上。",
+          "ids": [
+            "Q012",
+            "Q026",
+            "Q059"
+          ],
+          "sourceNumbers": [
+            12,
+            26,
+            59
+          ]
+        }
+      ]
+    },
+    {
+      "name": "胡锦涛",
+      "title": "科学发展与社会建设相关线索",
+      "summary": "已获题目出现胡锦涛、国防和社会建设相关内容；这一部分题目尚未收齐，不把少量题目当作完整贡献清单。",
+      "items": [
+        {
+          "title": "现有题目线索",
+          "summary": "结合和谐社会建设、民生、国防军队建设等内容复习。人物专题索引仅表示相关，不将所有政策归功于单一个人。",
+          "ids": [
+            "Q005",
+            "Q041",
+            "Q077"
+          ],
+          "sourceNumbers": [
+            5,
+            41,
+            77
+          ]
+        }
+      ]
+    },
+    {
+      "name": "习近平",
+      "title": "全面深化改革与新时代发展",
+      "summary": "围绕以人民为中心、全面深化改革、发展理念、依法治国、国家治理与对外开放梳理。",
+      "items": [
+        {
+          "title": "改革与人民立场",
+          "summary": "全面深化改革的出发点和落脚点，与改革总目标分别记忆。",
+          "ids": [
+            "Q007",
+            "Q011",
+            "Q084",
+            "Q090",
+            "Q095"
+          ],
+          "sourceNumbers": [
+            7,
+            11,
+            84,
+            90,
+            95
+          ]
+        },
+        {
+          "title": "发展与开放",
+          "summary": "新发展理念、现代化经济体系、一带一路和人类命运共同体，是已获题目中的主要线索。",
+          "ids": [
+            "Q004",
+            "Q025",
+            "Q062",
+            "Q089",
+            "Q091"
+          ],
+          "sourceNumbers": [
+            4,
+            25,
+            62,
+            89,
+            91
+          ]
+        },
+        {
+          "title": "治理与历史方位",
+          "summary": "区分新时代历史方位、指导思想入宪、法治建设和小康社会实现等不同层次。",
+          "ids": [
+            "Q040",
+            "Q054",
+            "Q064",
+            "Q067",
+            "Q075",
+            "Q079",
+            "Q080",
+            "Q104"
+          ],
+          "sourceNumbers": [
+            40,
+            54,
+            64,
+            67,
+            75,
+            79,
+            80,
+            104
+          ]
+        }
+      ]
+    }
+  ],
+  "complete": false,
+  "source": "学习通 / 改革开放史 / 期末考试题库",
+  "sourceDate": "2026-12-14",
+  "coverage": "原题1—105；单选105题。剩余373题因来源站安全验证未提取。"
+}
